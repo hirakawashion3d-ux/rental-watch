@@ -1,5 +1,93 @@
 [
   {
+    "id": "u-20261220-1305-felicita-sumiyoshi-501-ended",
+    "propertyId": "felicita-sumiyoshi-501",
+    "timestamp": "2026-12-20T13:05:23+09:00",
+    "type": "ended",
+    "title": "フェリチタ住吉 501号室を終了・除外",
+    "description": "Canary同一501号室に掲載終了明記、ニフティ旧直接URLは建物ページに移行。現在有効な同一号室の募集を確認できない。",
+    "previousValue": "A",
+    "newValue": "現行一覧から除外",
+    "links": [
+      {
+        "label": "追跡URL",
+        "url": "https://web.canary-app.jp/chintai/rooms/e1c7526a-cbd5-46c0-802c-95f36ee2b5be/",
+        "status": "ended"
+      },
+      {
+        "label": "追跡URL",
+        "url": "https://myhome.nifty.com/rent/tokyo/kotoku_ct/detail_fc7410281c2d30b192025e183e7da9ef/",
+        "status": "ended"
+      }
+    ]
+  },
+  {
+    "id": "u-20261220-1305-due-ryogoku-iii-1003-ended",
+    "propertyId": "due-ryogoku-iii-1003",
+    "timestamp": "2026-12-20T13:05:23+09:00",
+    "type": "ended",
+    "title": "ドゥーエ両国III 1003号室を終了・除外",
+    "description": "HOME'S追跡ページ掲載終了。CHINTAIの同階旧情報は10月12日更新・鮮度不足、現行同一号室の確認不能。成約断定ではなく現行候補から除外。",
+    "previousValue": "HOLD",
+    "newValue": "現行一覧から除外",
+    "links": [
+      {
+        "label": "追跡URL",
+        "url": "https://www.homes.co.jp/chintai/b-1502200146169/",
+        "status": "ended"
+      },
+      {
+        "label": "追跡URL",
+        "url": "https://www.chintai.net/detail/bk-C010099870000016110682020001/",
+        "status": "ended"
+      }
+    ]
+  },
+  {
+    "id": "u-20261220-1305-makes-design-kayabacho-202-ended",
+    "propertyId": "makes-design-kayabacho-202",
+    "timestamp": "2026-12-20T13:05:23+09:00",
+    "type": "ended",
+    "title": "メイクスデザイン茅場町 202号室を終了・除外",
+    "description": "10月12日報告で問い合わせ不能として除外対象だったが未同期。今回もVECSはメンテナンス表示、別の追跡URL取得不能、現在の同一号室募集を確認できず。成約断定ではなく除外。",
+    "previousValue": "B",
+    "newValue": "現行一覧から除外",
+    "links": [
+      {
+        "label": "追跡URL",
+        "url": "https://www.vecs.co.jp/chintai/detail-679758a3212a4a5425e9d061/",
+        "status": "ended"
+      },
+      {
+        "label": "追跡URL",
+        "url": "https://www.c21kyouei.com/bkndetail/1772295129/room106391634/",
+        "status": "ended"
+      }
+    ]
+  },
+  {
+    "id": "u-20261220-1305-liveflat-morishita-ii-502-ended",
+    "propertyId": "liveflat-morishita-ii-502",
+    "timestamp": "2026-12-20T13:05:23+09:00",
+    "type": "ended",
+    "title": "LiveFlat森下II 502号室を終了・除外",
+    "description": "10月12日報告で募集終了・問い合わせ不可の除外対象だったが未同期。今回も追跡SUUMO・CHINTAIの直接ページ取得不能、現行同一号室を確認できず。成約断定ではなく除外。",
+    "previousValue": "B",
+    "newValue": "現行一覧から除外",
+    "links": [
+      {
+        "label": "追跡URL",
+        "url": "https://suumo.jp/chintai/jnc_000109125638/?bc=100521006886",
+        "status": "ended"
+      },
+      {
+        "label": "追跡URL",
+        "url": "https://www.chintai.net/detail/bk-C010086990000005115263160001/",
+        "status": "ended"
+      }
+    ]
+  },
+  {
     "id": "u-20261110-search-brief-reset",
     "timestamp": "2026-11-10T12:00:00+09:00",
     "type": "condition_change",
