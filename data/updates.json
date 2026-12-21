@@ -1,5 +1,59 @@
 [
   {
+    "id": "u-20261221-1905-urbanex-fukagawa-sumiyoshi-iii-802-condition",
+    "propertyId": "urbanex-fukagawa-sumiyoshi-iii-802",
+    "timestamp": "2026-12-21T19:05:23+09:00",
+    "type": "condition_change",
+    "title": "アーバネックス深川住吉Ⅲ 802号室 月額2,000円値下げ",
+    "description": "802号室：総額146000円、礼金0、住吉2分、2021年11月築RC、1DK 25.11㎡。三井の賃貸12/21更新とCHINTAI系2026-12-20更新の直接詳細で確認。三井・CHINTAI・HOME'Sで現行賃料一致。HOME'Sの一部にペット相談非該当表示、三井・CHINTAIは相談可。正式条件要確認。 二人暮らしには狭い。",
+    "previousValue": "月額148000円、礼金0",
+    "newValue": "月額146000円、敷金136000円・礼金0円。判明初期費用413600円＋未確認費用。",
+    "links": [
+      {
+        "label": "三井の賃貸 802号室",
+        "url": "https://www.mitsui-chintai.co.jp/rf/tatemono/10177/802",
+        "status": "active"
+      },
+      {
+        "label": "CHINTAI系 現行同一条件・二人入居可",
+        "url": "https://www.chintai.net/detail/bk/C010087040000005121573270001/",
+        "status": "active"
+      },
+      {
+        "label": "HOME'S 現行照合",
+        "url": "https://www.homes.co.jp/chintai/room/5ceeb6fd1bfc2db060ac5020118237c66adc4630/",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "u-20261221-1905-urbanex-fukagawa-sumiyoshi-iii-503-condition",
+    "propertyId": "urbanex-fukagawa-sumiyoshi-iii-503",
+    "timestamp": "2026-12-21T19:05:23+09:00",
+    "type": "condition_change",
+    "title": "アーバネックス深川住吉Ⅲ 503号室 礼金なし・賃料改定",
+    "description": "503号室：総額145000円、礼金0、住吉2分、2021年11月築RC、1DK 25.16㎡。三井の賃貸12/21更新とCHINTAI系2026-12-19更新の直接詳細で確認。HOME'S 12/21更新の同階同面積は賃料13.6万円・居住中・入居相談。三井とWoman.CHINTAIは13.5万円・礼0、即案内/即入居。別のHOME'S旧募集終了は現行同一号室が複数確認できるため除外根拠としない。 二人暮らしには狭い。",
+    "previousValue": "月額146000円、礼金1ヶ月",
+    "newValue": "月額145000円、敷金135000円・礼金0円。判明初期費用411000円＋未確認費用。",
+    "links": [
+      {
+        "label": "三井の賃貸 503号室",
+        "url": "https://www.mitsui-chintai.co.jp/rf/tatemono/10177/503",
+        "status": "active"
+      },
+      {
+        "label": "CHINTAI系 現行同一条件・二人入居可",
+        "url": "https://woman.chintai/w-C010100131110950073326000001/",
+        "status": "active"
+      },
+      {
+        "label": "HOME'S 現行照合",
+        "url": "https://www.homes.co.jp/chintai/room/e48c82c5079ff6ad011e3e55b55b951ae3601f9f/",
+        "status": "active"
+      }
+    ]
+  },
+  {
     "id": "u-20261220-1305-felicita-sumiyoshi-501-ended",
     "propertyId": "felicita-sumiyoshi-501",
     "timestamp": "2026-12-20T13:05:23+09:00",

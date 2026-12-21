@@ -245,28 +245,22 @@
     "room": "503号室",
     "rank": "HOLD",
     "status": "needs_confirmation",
-    "summary": "住吉2分・菊川11〜13分、5階北向き、1DK・25.16㎡、総額14.5〜14.6万円、2021年11月築RC。Housecom/HOME'Sの503号室exact pageとWoman.CHINTAIの現行同室照合で募集中・二人入居可・全居室フローリングを確認。現行サイトで賃料13.5万円と13.6万円が併存するため保留。洋室1.9帖で家具制約が大きい。",
+    "summary": "503号室：総額145000円、礼金0、住吉2分、2021年11月築RC、1DK 25.16㎡。三井の賃貸12/21更新とCHINTAI系2026-12-19更新の直接詳細で確認。HOME'S 12/21更新の同階同面積は賃料13.6万円・居住中・入居相談。三井とWoman.CHINTAIは13.5万円・礼0、即案内/即入居。別のHOME'S旧募集終了は現行同一号室が複数確認できるため除外根拠としない。 二人暮らしには狭い。",
     "address": "東京都江東区住吉2丁目24-2",
     "areaName": "住吉・菊川",
-    "totalMonthlyCost": 146000,
-    "rent": 136000,
+    "totalMonthlyCost": 145000,
+    "rent": 135000,
     "managementFee": 10000,
     "priceAlternatives": [
-      {
-        "rent": 135000,
-        "managementFee": 10000,
-        "total": 145000,
-        "source": "Woman.CHINTAI/一部現行仲介"
-      },
       {
         "rent": 136000,
         "managementFee": 10000,
         "total": 146000,
-        "source": "Housecom/HOME'S"
+        "source": "HOME'S 12/21更新・居住中"
       }
     ],
-    "deposit": "1ヶ月",
-    "keyMoney": "1ヶ月",
+    "deposit": "1ヶ月（135000円）",
+    "keyMoney": 0,
     "layout": "1DK（DK7.6帖＋洋室1.9帖）",
     "area": 25.16,
     "built": "2021-11",
@@ -288,13 +282,14 @@
       }
     ],
     "commute": {
-      "shibuya": "住吉から半蔵門線直通約27分。駅徒歩2分と待ち時間込みでドアツードア概ね32〜38分",
-      "toranomonHills": "住吉から鉄道約25〜33分。駅徒歩2分と待ち時間込みでドアツードア概ね30〜40分"
+      "meguro": "駅間約39〜41分・乗換1〜2回の参考例、駅徒歩2分別。平日朝の時刻指定未検証",
+      "shinagawa": "駅間約28〜35分・乗換1回の参考例、駅徒歩2分別。平日朝の時刻指定未検証",
+      "nihonbashi": "駅間約18〜25分・乗換1回の参考例、駅徒歩2分別。平日朝の時刻指定未検証"
     },
     "occupancy": {
       "twoPeople": true,
       "cohabitation": true,
-      "evidence": "Woman.CHINTAI現行5階住戸に『二人入居可』を明記し、同ページの空室一覧で5階503号室・25.16㎡・北向きを照合。Housecom/HOME'Sの503号室exact pageとも階・面積・方角・敷礼が一致"
+      "evidence": "2026-12-19更新のCHINTAI系現行同一階・面積・方角・賃料のページに二人入居可。三井の賃貸の号室明記と照合。"
     },
     "amenities": [
       "24時間ゴミ出し",
@@ -318,7 +313,7 @@
     "soundproof": "RC造だが、防音・楽器相談・二重サッシ・戸境壁厚・遮音等級の明記なし。強い加点なし",
     "layoutReview": {
       "noJapaneseRoomEvidence": "Woman.CHINTAIでDK7.6帖＋洋室1.9帖・全居室フローリング、HOME'S/Housecomで間取り図・室内写真を確認。和室・畳なし",
-      "bedPosition": "洋室1.9帖。寝室を玄関・キッチン動線から分離できるが極小。シングル中心で、小型セミダブルも有効寸法次第。一般的なダブルは非推奨",
+      "bedPosition": "洋室1.9帖（旧間取り記録）。シングル中心、ダブルは非推奨。",
       "deskPosition": "DK7.6帖の壁面に幅80〜100cm程度の机1台を置く案。2人分の大型デスク常設は厳しい",
       "diningPosition": "DK7.6帖。冷蔵庫・食器棚後に小型2人用テーブルか机1台を優先する構成",
       "circulation": "寝室極小・DK偏重。ベッドは生活動線から切れるが洋室の余白がほぼない",
@@ -336,50 +331,67 @@
       "firstFloorRisk": "5階のため該当なし"
     },
     "availability": {
-      "occupancyStatus": "空家・募集中",
-      "moveInDate": "即入居可（現行主要ページ）",
-      "listingUpdatedAt": "Housecom 2026-09-10、HOME'S 2026-09-10、Woman.CHINTAI 2026-09-11",
+      "occupancyStatus": "募集中・即入居と居住中の掲載差あり",
+      "moveInDate": "即入居／相談（媒体差）",
+      "listingUpdatedAt": "三井 2026-12-21、CHINTAI系 2026-12-19、HOME'S 2026-12-21",
       "phoneCheckRequired": true,
-      "consistency": "503号室・5階・25.16㎡・北向き・敷1礼1は一致。ただし現行賃料が13.5万円と13.6万円で不一致のため正式賃料を要確認",
-      "urlCheck": "2026-09-11 06:53 JSTにHousecom 503号室、HOME'S 5階25.16㎡、Woman.CHINTAI現行ページを直接開き、問い合わせ/見学導線・更新日・募集中状態を確認",
-      "notes": "正式賃料、現在の申込有無、洋室1.9帖の有効寸法、ベッド設置可否、冷蔵庫・食器棚後のDK通路幅、インターネット料金込み有無、戸境壁・窓の遮音仕様を確認"
+      "consistency": "HOME'S 12/21更新の同階同面積は賃料13.6万円・居住中・入居相談。三井とWoman.CHINTAIは13.5万円・礼0、即案内/即入居。別のHOME'S旧募集終了は現行同一号室が複数確認できるため除外根拠としない。",
+      "urlCheck": "2026-12-21T19:05:23+09:00 三井の賃貸の号室別詳細、CHINTAI系現行詳細、HOME'S直接ページを取得。問い合わせ導線確認。",
+      "notes": "申込有無・正式入居時期・ペット条件・初期費用・家具実寸を要確認。"
     },
     "links": [
       {
-        "label": "Housecom 503号室 exact direct",
-        "url": "https://www.housecom.jp/room_4994359/",
+        "label": "三井の賃貸 503号室",
+        "url": "https://www.mitsui-chintai.co.jp/rf/tatemono/10177/503",
         "status": "active"
       },
       {
-        "label": "HOME'S 503号室相当 direct",
-        "url": "https://www.homes.co.jp/chintai/room/e48c82c5079ff6ad011e3e55b55b951ae3601f9f/",
-        "status": "active"
-      },
-      {
-        "label": "Woman.CHINTAI 5階503号室現行照合",
+        "label": "CHINTAI系 現行同一条件・二人入居可",
         "url": "https://woman.chintai/w-C010100131110950073326000001/",
+        "status": "active"
+      },
+      {
+        "label": "HOME'S 現行照合",
+        "url": "https://www.homes.co.jp/chintai/room/e48c82c5079ff6ad011e3e55b55b951ae3601f9f/",
         "status": "active"
       }
     ],
     "imageUrl": null,
     "floorplanUrl": null,
     "firstSeenAt": "2026-09-11T06:53:14+09:00",
-    "lastCheckedAt": "2026-09-11T06:53:14+09:00",
-    "updatedAt": "2026-09-11T06:53:14+09:00"
+    "lastCheckedAt": "2026-12-21T19:05:23+09:00",
+    "updatedAt": "2026-12-21T19:05:23+09:00",
+    "initialCosts": {
+      "source": "https://www.mitsui-chintai.co.jp/rf/tatemono/10177/503",
+      "firstMonth": 145000,
+      "deposit": 135000,
+      "keyMoney": 0,
+      "guaranteeInitial": 87000,
+      "keyExchange": 44000,
+      "knownSubtotal": 411000,
+      "unknown": [
+        "仲介手数料",
+        "火災保険料",
+        "その他必須費用・日割り"
+      ],
+      "cleaningAtMoveOut": 44000,
+      "monthlyAccountTransfer": 220,
+      "shortTermPenalty": "1年未満解約：賃料1ヶ月＋フリーレント適用分（該当時）"
+    }
   },
   {
     "id": "urbanex-fukagawa-sumiyoshi-iii-802",
     "name": "アーバネックス深川住吉Ⅲ",
     "room": "802号室",
-    "rank": "HOLD",
-    "status": "needs_confirmation",
-    "summary": "住吉1〜2分・菊川13分、8階北向き、1DK・25.11㎡、総額14.8万円へ1万円値下げを確認。HOME'S 802号室は2026-10-07更新、Housecomは10-06更新、CHINTAIは10-04更新で13.8万円＋1万円・即入居・問い合わせ可能。CHINTAIで二人入居可を確認。一方、一部現行仲介ページに旧13.9万円表示が残るためHOLD・要電話確認。",
+    "rank": "B",
+    "status": "active",
+    "summary": "802号室：総額146000円、礼金0、住吉2分、2021年11月築RC、1DK 25.11㎡。三井の賃貸12/21更新とCHINTAI系2026-12-20更新の直接詳細で確認。三井・CHINTAI・HOME'Sで現行賃料一致。HOME'Sの一部にペット相談非該当表示、三井・CHINTAIは相談可。正式条件要確認。 二人暮らしには狭い。",
     "address": "東京都江東区住吉2丁目24-2",
     "areaName": "住吉・菊川",
-    "totalMonthlyCost": 148000,
-    "rent": 138000,
+    "totalMonthlyCost": 146000,
+    "rent": 136000,
     "managementFee": 10000,
-    "deposit": "1ヶ月",
+    "deposit": "1ヶ月（136000円）",
     "keyMoney": 0,
     "layout": "1DK（DK7.6帖＋洋室2.2帖）",
     "area": 25.11,
@@ -402,13 +414,14 @@
       }
     ],
     "commute": {
-      "shibuya": "住吉から半蔵門線直通約27分。駅徒歩1〜2分・待ち時間込みでドアツードア概ね31〜37分",
-      "toranomonHills": "住吉から鉄道約25〜31分。駅徒歩1〜2分・待ち時間込みでドアツードア概ね30〜38分"
+      "meguro": "駅間約39〜41分・乗換1〜2回の参考例、駅徒歩2分別。平日朝の時刻指定未検証",
+      "shinagawa": "駅間約28〜35分・乗換1回の参考例、駅徒歩2分別。平日朝の時刻指定未検証",
+      "nihonbashi": "駅間約18〜25分・乗換1回の参考例、駅徒歩2分別。平日朝の時刻指定未検証"
     },
     "occupancy": {
       "twoPeople": true,
       "cohabitation": true,
-      "evidence": "CHINTAIの現行8階同一住戸に「二人入居可」を明記。HOME'S/Housecomの802号室exactと8階・25.11㎡・北向き・賃料条件が一致"
+      "evidence": "2026-12-20更新のCHINTAI系現行同一階・面積・方角・賃料のページに二人入居可。三井の賃貸の号室明記と照合。"
     },
     "amenities": [
       "24時間ゴミ出し",
@@ -433,7 +446,7 @@
     "soundproof": "RC造だが、防音・楽器相談・二重サッシ・戸境壁厚・遮音等級の具体的明記は確認できず。強い防音加点なし",
     "layoutReview": {
       "noJapaneseRoomEvidence": "HOME'S 802号室の間取り図・室内写真とフローリング表記、CHINTAIの現行同一住戸情報から和室・畳なしを確認",
-      "bedPosition": "洋室2.2帖を寝室にして玄関・キッチン動線からベッドを分離できるが非常に小さい。シングル中心、コンパクトなセミダブルは実寸次第。一般的なダブルは非推奨",
+      "bedPosition": "洋室2.2帖（旧間取り記録）。シングル中心、ダブルは非推奨。",
       "deskPosition": "DK7.6帖の壁面に幅80〜100cm程度の机1台を優先。2人分の大型デスク常設は厳しい",
       "diningPosition": "DK7.6帖。冷蔵庫・食器棚後に小型2人用テーブル＋コンパクト机1台を狙う構成",
       "circulation": "寝室分離は可能だが、寝室の絶対面積が小さい。DK側へ家具機能を寄せる前提",
@@ -451,35 +464,53 @@
       "firstFloorRisk": "8階のため該当なし"
     },
     "availability": {
-      "occupancyStatus": "空家・募集中。HOME'S/Housecom/CHINTAIで現在問い合わせ可能",
-      "moveInDate": "即時 / 即入居",
-      "listingUpdatedAt": "HOME'S 2026-10-07、Housecom 2026-10-06、CHINTAI 2026-10-04",
+      "occupancyStatus": "募集中・即入居表示",
+      "moveInDate": "即入居（CHINTAI/HOME'S）、三井の入居可能日欄は9月下旬",
+      "listingUpdatedAt": "三井 2026-12-21、CHINTAI系 2026-12-20、HOME'S 2026-12-21",
       "phoneCheckRequired": true,
-      "consistency": "802号室・8階・25.11㎡・北向きは一致。13.8万円＋1万円のfresh掲載を複数確認した一方、一部仲介に13.9万円＋1万円の表示が残るため正式賃料を要確認",
-      "urlCheck": "2026-10-07 10:10 JSTにHOME'S 802号室exact、Housecom 802号室exact、CHINTAI現行8階directを直接開き、現在募集・問い合わせ可能を確認",
-      "notes": "現在の申込有無、正式賃料13.8万円への更新確定、洋室2.2帖の有効寸法、ベッド設置後の通路、無料ネット有無、戸境壁・窓の遮音仕様を要確認"
+      "consistency": "三井・CHINTAI・HOME'Sで現行賃料一致。HOME'Sの一部にペット相談非該当表示、三井・CHINTAIは相談可。正式条件要確認。",
+      "urlCheck": "2026-12-21T19:05:23+09:00 三井の賃貸の号室別詳細、CHINTAI系現行詳細、HOME'S直接ページを取得。問い合わせ導線確認。",
+      "notes": "申込有無・正式入居時期・ペット条件・初期費用・家具実寸を要確認。"
     },
     "links": [
       {
-        "label": "HOME'S 802号室 exact",
-        "url": "https://www.homes.co.jp/chintai/room/7c1249e6c84e3f99bbf4b791de225f1e1fdfc45f/",
+        "label": "三井の賃貸 802号室",
+        "url": "https://www.mitsui-chintai.co.jp/rf/tatemono/10177/802",
         "status": "active"
       },
       {
-        "label": "Housecom 802号室 exact",
-        "url": "https://www.housecom.jp/room_4608663/",
+        "label": "CHINTAI系 現行同一条件・二人入居可",
+        "url": "https://www.chintai.net/detail/bk/C010087040000005121573270001/",
         "status": "active"
       },
       {
-        "label": "CHINTAI 現行8階direct",
-        "url": "https://www.chintai.net/detail/bk-C010087040000005121573270001/",
+        "label": "HOME'S 現行照合",
+        "url": "https://www.homes.co.jp/chintai/room/5ceeb6fd1bfc2db060ac5020118237c66adc4630/",
         "status": "active"
       }
     ],
     "imageUrl": null,
     "floorplanUrl": null,
     "firstSeenAt": "2026-09-11T06:53:14+09:00",
-    "lastCheckedAt": "2026-10-07T10:10:06+09:00",
-    "updatedAt": "2026-10-07T10:10:06+09:00"
+    "lastCheckedAt": "2026-12-21T19:05:23+09:00",
+    "updatedAt": "2026-12-21T19:05:23+09:00",
+    "priceAlternatives": [],
+    "initialCosts": {
+      "source": "https://www.mitsui-chintai.co.jp/rf/tatemono/10177/802",
+      "firstMonth": 146000,
+      "deposit": 136000,
+      "keyMoney": 0,
+      "guaranteeInitial": 87600,
+      "keyExchange": 44000,
+      "knownSubtotal": 413600,
+      "unknown": [
+        "仲介手数料",
+        "火災保険料",
+        "その他必須費用・日割り"
+      ],
+      "cleaningAtMoveOut": 44000,
+      "monthlyAccountTransfer": 220,
+      "shortTermPenalty": "1年未満解約：賃料1ヶ月＋フリーレント適用分（該当時）"
+    }
   }
 ]
