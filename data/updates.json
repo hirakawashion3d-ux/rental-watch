@@ -1,5 +1,53 @@
 [
   {
+    "id": "u-20261221-2205-maison-de-grace-magome-205",
+    "propertyId": "maison-de-grace-magome-205",
+    "timestamp": "2026-12-21T22:05:23+09:00",
+    "type": "new",
+    "title": "メゾン・ド・グラース馬込 205号室を新規確認",
+    "description": "3社の現行直接ページで総額14.5万円、敷礼ゼロ、ゼロヘヤ仲介料無料、二人入居可・全室洋室・即入居を確認。26.36㎡で狭さ、保証料月額2%、清掃・鍵費用未確認のためB。契約判明分23.75万円＋未確認費用、節約引越し等予算15万円を加え38.75万円＋未確認費用。",
+    "newValue": "B・新規（14.5万円・敷礼仲介ゼロ）",
+    "links": [
+      {
+        "label": "ゼロヘヤ 205号室 仲介無料・12/19確認",
+        "url": "https://www.r-core.co.jp/rent/56472/26446605/",
+        "status": "active"
+      },
+      {
+        "label": "SUUMO 205号室 12/20更新",
+        "url": "https://suumo.jp/chintai/jnc_000111457757/?bc=100539772344&smk=r07",
+        "status": "active"
+      },
+      {
+        "label": "ハウスコム 205号室 12/18更新",
+        "url": "https://www.housecom.jp/room_5978500/",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "u-20261221-2205-liveflat-morishita-ii-401-ended",
+    "propertyId": "liveflat-morishita-ii-401",
+    "timestamp": "2026-12-21T22:05:23+09:00",
+    "type": "ended",
+    "title": "LiveFlat森下II 401号室を現行一覧から除外",
+    "description": "追跡SUUMO個別ページは物件ライブラリー、Canary個別ページは建物ページへ転送。HOME'S取得不能、Woman.CHINTAIは2か月前の情報のみ。現行検索で確認できる同面積住戸は2階で401とは別室。401への有効な問い合わせ可能個別募集を確認できず掲載終了扱いで除外（成約の断定なし）。",
+    "previousValue": "HOLD",
+    "newValue": "終了・除外",
+    "links": [
+      {
+        "label": "SUUMO 401追跡URL（建物ライブラリーへ転送）",
+        "url": "https://suumo.jp/chintai/bc_100528802635/",
+        "status": "ended"
+      },
+      {
+        "label": "Canary 401追跡URL（建物ページへ転送）",
+        "url": "https://web.canary-app.jp/chintai/rooms/790ca555-fc93-4204-9ee7-034e80d9906b/",
+        "status": "ended"
+      }
+    ]
+  },
+  {
     "id": "u-20261221-1905-urbanex-fukagawa-sumiyoshi-iii-802-condition",
     "propertyId": "urbanex-fukagawa-sumiyoshi-iii-802",
     "timestamp": "2026-12-21T19:05:23+09:00",
