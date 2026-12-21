@@ -1,5 +1,32 @@
 [
   {
+    "id": "u-20261222-0705-grand-air-morishita-east-703-ended",
+    "propertyId": "grand-air-morishita-east-703",
+    "timestamp": "2026-12-22T07:05:24+09:00",
+    "type": "ended",
+    "title": "グランエール森下EAST 703号室を現行一覧から除外",
+    "description": "恵比寿不動産の703号室に契約済み明記、HOME'S同号室に掲載終了、SUUMO追跡URLは過去物件ライブラリーへ転送。ハウスコムは号室・賃料非表示。リテラは9/29更新の古い掲載のみ。現在有効な同一号室の募集を確認できず除外。",
+    "previousValue": "HOLD",
+    "newValue": "終了・除外",
+    "links": [
+      {
+        "label": "恵比寿不動産 703号室 契約済み",
+        "url": "https://ebisu-fudousan.com/rent/33489/203373/",
+        "status": "ended"
+      },
+      {
+        "label": "HOME'S 703号室 掲載終了",
+        "url": "https://www.homes.co.jp/chintai/b-31041560006431/",
+        "status": "ended"
+      },
+      {
+        "label": "SUUMO 旧募集URL",
+        "url": "https://suumo.jp/chintai/jnc_000100801834/?bc=100529175550&smk=r02",
+        "status": "ended"
+      }
+    ]
+  },
+  {
     "id": "u-20261221-2205-maison-de-grace-magome-205",
     "propertyId": "maison-de-grace-magome-205",
     "timestamp": "2026-12-21T22:05:23+09:00",
