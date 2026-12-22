@@ -1,5 +1,36 @@
 [
   {
+    "id": "u-20261222-1005-asyl-court-nishimagome-ii-210",
+    "propertyId": "asyl-court-nishimagome-ii-210",
+    "timestamp": "2026-12-22T10:05:24+09:00",
+    "type": "new",
+    "title": "アジールコート西馬込Ⅱ 210号室 新規・要電話確認",
+    "description": "月額13.5万円、仲介無料（ゼロヘヤ）、敷礼各1ヶ月、2022年築RC、2階、1DK25.28㎡、西馬込徒歩7〜9分。現行4媒体で照合。即入居と居住中で媒体差、要電話確認。狭さと初期費用が難点。 ハウスコム12/21更新で二人入居、いい部屋ネット12/21更新で全居室フローリング確認。判明契約費44.85万円、節約引越し予算15万円込み59.85万円＋未確認費用。",
+    "newValue": "HOLD・新規（月額13.5万円、仲介無料、敷礼各1ヶ月）",
+    "links": [
+      {
+        "label": "ハウスコム 0210号室 12/21更新・二人入居可",
+        "url": "https://www.housecom.jp/room_6101091/",
+        "status": "active"
+      },
+      {
+        "label": "ゼロヘヤ 210号室 仲介料無料・12/9確認",
+        "url": "https://www.r-core.co.jp/rent/38865/26171062/",
+        "status": "active"
+      },
+      {
+        "label": "いい部屋ネット 同階・同面積 12/21更新",
+        "url": "https://www.eheya.net/detail/300001713022218000001/",
+        "status": "active"
+      },
+      {
+        "label": "HOME'S 210号室 12/21更新・居住中",
+        "url": "https://www.homes.co.jp/chintai/b-1110480205297/",
+        "status": "active"
+      }
+    ]
+  },
+  {
     "id": "u-20261222-0705-grand-air-morishita-east-703-ended",
     "propertyId": "grand-air-morishita-east-703",
     "timestamp": "2026-12-22T07:05:24+09:00",

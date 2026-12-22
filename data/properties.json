@@ -1,5 +1,143 @@
 [
   {
+    "id": "asyl-court-nishimagome-ii-210",
+    "name": "アジールコート西馬込Ⅱ",
+    "room": "210号室",
+    "rank": "HOLD",
+    "status": "needs_confirmation",
+    "summary": "月額13.5万円、仲介無料（ゼロヘヤ）、敷礼各1ヶ月、2022年築RC、2階、1DK25.28㎡、西馬込徒歩7〜9分。現行4媒体で照合。即入居と居住中で媒体差、要電話確認。狭さと初期費用が難点。",
+    "address": "東京都大田区南馬込6-10-9",
+    "areaName": "西馬込・南馬込",
+    "totalMonthlyCost": 135000,
+    "rent": 123000,
+    "managementFee": 12000,
+    "deposit": "1ヶ月（123000円）",
+    "keyMoney": 123000,
+    "layout": "1DK（参考：DK7.4帖＋洋室2.6帖、WIC）",
+    "area": 25.28,
+    "built": "2022-02",
+    "floor": 2,
+    "totalFloors": 5,
+    "direction": "東（ハウスコム・いい部屋ネット）／西（HOME'S）",
+    "stations": [
+      {
+        "name": "西馬込駅",
+        "minutes": "7〜9"
+      }
+    ],
+    "commute": {
+      "meguro": "徒歩込み約25〜30分、五反田乗換1回（別時間帯実測経路と平日8時台浅草線時刻表による概算）",
+      "shinagawa": "徒歩込み約26〜33分、泉岳寺または五反田で1回乗換（別時間帯実測経路と時刻表による概算）",
+      "nihonbashi": "徒歩込み約32〜35分＋待ち、浅草線直通0回（駅間25〜26分の朝時刻表参考、平日当日の時刻指定未確認）"
+    },
+    "occupancy": {
+      "twoPeople": true,
+      "cohabitation": true,
+      "evidence": "ハウスコム0210号室に2人入居可、いい部屋ネット同階同面積同条件に二人可・全居室フローリング明記"
+    },
+    "amenities": [
+      "バス・トイレ別",
+      "室内洗濯機置場",
+      "独立洗面台",
+      "浴室乾燥",
+      "オートロック",
+      "防犯カメラ",
+      "宅配ボックス",
+      "エレベーター",
+      "光ファイバー（ゼロヘヤ）",
+      "ウォークインクローゼット",
+      "シューズボックス",
+      "全居室フローリング",
+      "敷地内ゴミ置場"
+    ],
+    "pet": "現行確定条件未確認",
+    "soundproof": "RCだが具体的遮音仕様・楽器相談・二重サッシ等未確認",
+    "layoutReview": {
+      "noJapaneseRoomEvidence": "いい部屋ネット同階同面積に全居室フローリング、ハウスコム0210に間取り図あり",
+      "bedPosition": "洋室にベッドを置き寝室分離。参考2.6帖でダブルは難しい可能性、寸法未確認",
+      "deskPosition": "DK壁際に小型机1台を優先",
+      "diningPosition": "小型食卓と冷蔵庫・食器棚設置後の幅を確認",
+      "circulation": "寝室分離できるが25.28㎡で大型机2台とダブルベッドは厳しい可能性",
+      "bedSeparated": true,
+      "narrowRailroadLayout": "実寸未確認",
+      "furnitureFlexibility": "低",
+      "coupleLiving": "家賃は抑えられるが狭く初期費用は高い"
+    },
+    "buildingReview": {
+      "ageEvaluation": "2022年2〜3月築、築約4年",
+      "renovation": "築浅のため対象外",
+      "plumbing": "更新履歴未確認",
+      "commonAreaManagement": "防犯・宅配・エレベーター等あり、管理実態未確認",
+      "earthquakeResistance": "耐震等級未確認",
+      "firstFloorRisk": "2階"
+    },
+    "availability": {
+      "occupancyStatus": "4媒体で問い合わせ可能。ゼロヘヤ即時、他社相談・HOME'S居住中",
+      "moveInDate": "即時／相談（媒体差）",
+      "listingUpdatedAt": "ハウスコム・いい部屋ネット・HOME'S 12/21、ゼロヘヤ12/9確認",
+      "phoneCheckRequired": true,
+      "consistency": "号室・賃料・面積一致、入居時期・向き・築月に媒体差。仲介料も媒体差",
+      "urlCheck": "2026-12-22T10:05:24+09:00",
+      "notes": "申込有無・退去予定・方角・正式入居日・清掃費支払時期・鍵代・保険・家具実寸を確認"
+    },
+    "initialCosts": {
+      "source": "https://www.r-core.co.jp/rent/38865/26171062/",
+      "firstMonth": 135000,
+      "deposit": 123000,
+      "keyMoney": 123000,
+      "brokerage": 0,
+      "guaranteeInitial": 67500,
+      "knownSubtotal": 448500,
+      "unknown": [
+        "火災保険",
+        "鍵交換",
+        "その他必須費用",
+        "日割り",
+        "清掃費支払時期"
+      ],
+      "cleaningFee": 39600,
+      "airconCleaningPerUnit": 16500,
+      "monthlyAccountTransfer": 220,
+      "annualGuarantee": "月額総賃料25%（33750円）",
+      "shortTermPenalty": "1年以内解約：賃料1ヶ月分（ハウスコム）",
+      "freeRent": 0,
+      "moveBudget": {
+        "moving": 70000,
+        "furniture": 30000,
+        "oldHomeReserve": 50000,
+        "knownPlusBudget": 598500,
+        "notes": "節約想定、見積未取得、未確認契約費用別。清掃費が契約時なら1台分計56100円加算。"
+      }
+    },
+    "links": [
+      {
+        "label": "ハウスコム 0210号室 12/21更新・二人入居可",
+        "url": "https://www.housecom.jp/room_6101091/",
+        "status": "active"
+      },
+      {
+        "label": "ゼロヘヤ 210号室 仲介料無料・12/9確認",
+        "url": "https://www.r-core.co.jp/rent/38865/26171062/",
+        "status": "active"
+      },
+      {
+        "label": "いい部屋ネット 同階・同面積 12/21更新",
+        "url": "https://www.eheya.net/detail/300001713022218000001/",
+        "status": "active"
+      },
+      {
+        "label": "HOME'S 210号室 12/21更新・居住中",
+        "url": "https://www.homes.co.jp/chintai/b-1110480205297/",
+        "status": "active"
+      }
+    ],
+    "imageUrl": null,
+    "floorplanUrl": null,
+    "firstSeenAt": "2026-12-22T10:05:24+09:00",
+    "lastCheckedAt": "2026-12-22T10:05:24+09:00",
+    "updatedAt": "2026-12-22T10:05:24+09:00"
+  },
+  {
     "id": "maison-de-grace-magome-205",
     "name": "メゾン・ド・グラース馬込",
     "room": "205号室",
