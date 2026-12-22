@@ -1,5 +1,155 @@
 [
   {
+    "id": "m-residence-magome-302",
+    "name": "Mレジデンス",
+    "room": "302号室",
+    "rank": "B",
+    "status": "active",
+    "summary": "月額12.2万円、敷金・仲介手数料無料（ファーストレント）、礼金1ヶ月。2025年築RC、2階最上階、1DK25.11㎡、馬込徒歩5分。ネット無料。複数現行302号室で即入居・二人入居可を照合。広さ・初期費用の付帯項目は要確認。",
+    "address": "東京都大田区東馬込1丁目44-12",
+    "areaName": "馬込・東馬込",
+    "totalMonthlyCost": 122000,
+    "rent": 113000,
+    "managementFee": 9000,
+    "deposit": "0ヶ月（0円）",
+    "keyMoney": 113000,
+    "layout": "1DK（洋室4.3帖・DK5.9帖）",
+    "area": 25.11,
+    "built": "2025-02",
+    "floor": 2,
+    "totalFloors": 2,
+    "direction": "北",
+    "stations": [
+      {
+        "name": "馬込駅",
+        "minutes": 5
+      },
+      {
+        "name": "西大井駅",
+        "minutes": 14
+      },
+      {
+        "name": "荏原町駅",
+        "minutes": 15
+      }
+    ],
+    "commute": {
+      "meguro": "平日12/18 08:01→08:16 駅間15分＋徒歩5分、乗換1回（五反田）。待ち時間別",
+      "shinagawa": "平日12/22 07:12→07:28 駅間16分＋徒歩5分、乗換1回（泉岳寺）。別経路20〜21分＋徒歩5分",
+      "nihonbashi": "平日11/17朝8時台時刻表で駅間25〜26分＋徒歩5分、浅草線直通0回。待ち時間別、同一日検索未確認"
+    },
+    "occupancy": {
+      "twoPeople": true,
+      "cohabitation": true,
+      "evidence": "ファーストレント・いい部屋ネット・ハウスコムの302号室に二人入居可明記"
+    },
+    "amenities": [
+      "バス・トイレ別",
+      "室内洗濯機置場",
+      "独立洗面台",
+      "浴室乾燥",
+      "温水洗浄便座",
+      "宅配ボックス",
+      "オートロック",
+      "TVモニタ付インターホン",
+      "IH2口",
+      "インターネット無料",
+      "24時間換気",
+      "クローゼット（ファーストレント）",
+      "駐輪場（200円/月）"
+    ],
+    "pet": "不可（ファーストレント）",
+    "soundproof": "具体的な遮音性能・二重サッシ・壁厚等未確認",
+    "layoutReview": {
+      "noJapaneseRoomEvidence": "302号室の間取詳細は洋室4.3帖・DK5.9帖のみ、ファーストレント同号室にフローリング明記。間取り画像は取得不能、畳スペースの実物・寸法未確認。",
+      "bedPosition": "独立洋室にダブルベッドを置く案。収納扉との干渉・実寸要確認",
+      "deskPosition": "DK5.9帖の壁際に小型机1台を置く案。大型机2台は厳しい",
+      "diningPosition": "DKに小型食卓・冷蔵庫。収納と通路幅確認",
+      "circulation": "寝室分離可能。DK5.9帖は二人の共有空間として狭い。細長さ・通路幅未確認",
+      "bedSeparated": true,
+      "narrowRailroadLayout": "未確認",
+      "furnitureFlexibility": "低",
+      "coupleLiving": "低家賃優先向け、面積は小さい"
+    },
+    "buildingReview": {
+      "ageEvaluation": "2025年2月築、約1年10ヶ月",
+      "renovation": "築浅のため必須対象外",
+      "plumbing": "更新履歴未確認",
+      "commonAreaManagement": "管理員巡回と宅配・オートロック確認。管理実態未確認",
+      "earthquakeResistance": "耐震等級未確認",
+      "firstFloorRisk": "2階最上階"
+    },
+    "availability": {
+      "occupancyStatus": "現行3社の302号室に即入居・問い合わせ導線。ファーストレント空家、HOME'S同条件も空家。実空室・申込は電話未確認",
+      "moveInDate": "即入居（現行掲載）",
+      "listingUpdatedAt": "ファーストレント12/22、ハウスコム12/22、いい部屋ネット12/20、HOME'S同条件12/22",
+      "phoneCheckRequired": true,
+      "consistency": "現行号室・賃料・面積一致。過去のVision掲載は2027年2月中旬入居と異なるが直接取得不能、現在の条件根拠にはしない",
+      "urlCheck": "2026-12-23T07:05:22+09:00",
+      "notes": "仲介無料の適用・別会社記載の付帯費用・火災保険・清掃費・短期違約金・家具実寸を要確認"
+    },
+    "initialCosts": {
+      "source": "https://first-rent.jp/room/107814",
+      "firstMonth": 122000,
+      "deposit": 0,
+      "keyMoney": 113000,
+      "brokerage": 0,
+      "guaranteeInitial": 61000,
+      "keyExchange": 33000,
+      "contractAdmin": 11000,
+      "support": 16500,
+      "disinfection": 11000,
+      "knownSubtotal": 367500,
+      "knownSubtotalNote": "ファーストレントの仲介無料・保証料見込といい部屋ネット・ハウスコム記載の鍵交換・事務・サポート・消毒を合算した保守的試算。併用可否・支払時期要確認。",
+      "unknown": [
+        "火災保険料",
+        "清掃費・支払時期",
+        "日割り",
+        "短期解約違約金",
+        "その他必須費用"
+      ],
+      "monthlyGuarantee": "1.2%（総賃料を基礎と仮定して1464円）",
+      "monthlyTotalWithExtras": 123464,
+      "renewalFee": 113000,
+      "freeRent": 0,
+      "moveBudget": {
+        "moving": 70000,
+        "furniture": 30000,
+        "oldHomeReserve": 50000,
+        "knownPlusBudget": 517500,
+        "withInsuranceExample": 537500,
+        "notes": "節約想定・見積未取得。保険2万円仮置きの場合53.75万円、その他未確認費用別。仲介無料・付帯費適用確認。"
+      }
+    },
+    "links": [
+      {
+        "label": "ファーストレント 302号室・12/22更新・12/23 7時表示・仲介無料",
+        "url": "https://first-rent.jp/room/107814",
+        "status": "active"
+      },
+      {
+        "label": "いい部屋ネット 302号室・12/20更新",
+        "url": "https://www.eheya.net/detail/300001713022430000001/",
+        "status": "active"
+      },
+      {
+        "label": "ハウスコム 302号室・12/22更新",
+        "url": "https://www.housecom.jp/room_6115300/",
+        "status": "active"
+      },
+      {
+        "label": "HOME'S 同階同面積・12/22更新",
+        "url": "https://www.homes.co.jp/chintai/room/4e89151641fd12d5bd5625207f3c715d4a4bcb7f/",
+        "status": "active"
+      }
+    ],
+    "imageUrl": null,
+    "floorplanUrl": null,
+    "firstSeenAt": "2026-12-23T07:05:22+09:00",
+    "lastCheckedAt": "2026-12-23T07:05:22+09:00",
+    "updatedAt": "2026-12-23T07:05:22+09:00"
+  },
+  {
     "id": "alleyway-togoshi-201",
     "name": "アリウェイ戸越",
     "room": "201号室",

@@ -1,5 +1,36 @@
 [
   {
+    "id": "u-20261223-0705-m-residence-magome-302-new",
+    "propertyId": "m-residence-magome-302",
+    "timestamp": "2026-12-23T07:05:22+09:00",
+    "type": "new",
+    "title": "Mレジデンス 302号室を追加",
+    "description": "月額12.2万円・敷金0・仲介無料（ファーストレント）、礼金11.3万円。2025年築RC、馬込5分、2階最上階1DK25.11㎡。現行302号室3社照合。契約費用36.75万円（複数社条件合算概算）、引越し等15万円込み51.75万円、保険等未確認。",
+    "newValue": "122000円/月、25.11㎡",
+    "links": [
+      {
+        "label": "ファーストレント 302号室・12/22更新・12/23 7時表示・仲介無料",
+        "url": "https://first-rent.jp/room/107814",
+        "status": "active"
+      },
+      {
+        "label": "いい部屋ネット 302号室・12/20更新",
+        "url": "https://www.eheya.net/detail/300001713022430000001/",
+        "status": "active"
+      },
+      {
+        "label": "ハウスコム 302号室・12/22更新",
+        "url": "https://www.housecom.jp/room_6115300/",
+        "status": "active"
+      },
+      {
+        "label": "HOME'S 同階同面積・12/22更新",
+        "url": "https://www.homes.co.jp/chintai/room/4e89151641fd12d5bd5625207f3c715d4a4bcb7f/",
+        "status": "active"
+      }
+    ]
+  },
+  {
     "id": "u-20261222-1605-alleyway-togoshi-201-new",
     "propertyId": "alleyway-togoshi-201",
     "timestamp": "2026-12-22T16:05:23+09:00",
