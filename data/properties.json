@@ -1,5 +1,159 @@
 [
   {
+    "id": "alleyway-togoshi-201",
+    "name": "アリウェイ戸越",
+    "room": "201号室",
+    "rank": "B",
+    "status": "active",
+    "summary": "40.13㎡・1LDK、2014年築RC、戸越6〜7分、2階。総額15万円、月額付帯費込み15.2万円。広さ・通勤優位、敷礼各1ヶ月で初期費用高め。複数現行201号室照合、旧掲載終了もあり実空室は電話確認。",
+    "address": "東京都品川区戸越1-23-11",
+    "areaName": "戸越・戸越銀座",
+    "totalMonthlyCost": 150000,
+    "rent": 143000,
+    "managementFee": 7000,
+    "deposit": "1ヶ月（143000円）",
+    "keyMoney": 143000,
+    "layout": "1LDK（同階同面積の参考間取り：洋室6帖・LDK10帖、201の帖数は要確認）",
+    "area": 40.13,
+    "built": "2014-10",
+    "floor": 2,
+    "totalFloors": 4,
+    "direction": "未確認",
+    "stations": [
+      {
+        "name": "戸越駅",
+        "minutes": "6〜7"
+      },
+      {
+        "name": "戸越銀座駅",
+        "minutes": "8〜9"
+      },
+      {
+        "name": "戸越公園駅",
+        "minutes": 11
+      },
+      {
+        "name": "大崎広小路駅",
+        "minutes": 12
+      }
+    ],
+    "commute": {
+      "meguro": "徒歩込み約17〜25分、五反田乗換1回。朝の時刻表と駅間参考経路から概算",
+      "shinagawa": "徒歩込み約21〜27分、泉岳寺または五反田乗換1回。12/22朝の経路例と徒歩・待ちから概算",
+      "nihonbashi": "徒歩込み約25〜35分、浅草線直通0回。平日朝時刻表と駅間所要19〜20分の参考値"
+    },
+    "occupancy": {
+      "twoPeople": true,
+      "cohabitation": true,
+      "evidence": "HOME'S 201号室およびSUUMO 201号室に二人入居可明記"
+    },
+    "amenities": [
+      "バス・トイレ別",
+      "室内洗濯機置場",
+      "独立洗面台",
+      "浴室乾燥",
+      "追焚",
+      "オートロック",
+      "ダブルロック",
+      "宅配ボックス",
+      "2口コンロ",
+      "フローリング",
+      "バルコニー",
+      "駐輪場"
+    ],
+    "pet": "相談可の明記未確認",
+    "soundproof": "RC造だが具体的遮音性能未確認",
+    "layoutReview": {
+      "noJapaneseRoomEvidence": "HOME'S同一201号室の洋室・フローリング記載および間取り掲載。別媒体同階同面積の参考間取りも洋室＋LDK",
+      "bedPosition": "独立洋室にベッド、収納扉との干渉は実寸確認",
+      "deskPosition": "LDK壁沿いに机と食卓を配置する案。寸法未確認",
+      "diningPosition": "LDKを共有空間にし冷蔵庫・食器棚後の通路確認",
+      "circulation": "40.13㎡で寝室分離可能。細長さ・通路幅は実寸未確認",
+      "bedSeparated": true,
+      "narrowRailroadLayout": "未確認",
+      "furnitureFlexibility": "中〜高（実寸未確認）",
+      "coupleLiving": "25㎡台の登録物件より家具配置に余裕が期待できる"
+    },
+    "buildingReview": {
+      "ageEvaluation": "2014年10月築、約12年",
+      "renovation": "築20年以内のため必須対象外、実施履歴未確認",
+      "plumbing": "未確認",
+      "commonAreaManagement": "宅配BOX・オートロック確認、管理実態未確認",
+      "earthquakeResistance": "耐震等級未確認",
+      "firstFloorRisk": "2階"
+    },
+    "availability": {
+      "occupancyStatus": "201号室の現行4ページに即入居・問い合わせ導線。別会社旧掲載1件終了、現在の複数掲載と照合。実空室・申込は未確認",
+      "moveInDate": "即時（掲載上）",
+      "listingUpdatedAt": "HOME'S恵比寿12/21、SUUMO12/18、恵比寿不動産12/19、HOME'Sタウン12/17",
+      "phoneCheckRequired": true,
+      "consistency": "現行の号室・価格・面積・階数・敷礼一致。旧掲載終了あり、号室不明別掲載に価格差。",
+      "urlCheck": "2026-12-22T16:05:23+09:00",
+      "notes": "申込・正式費用・角部屋・二面採光・無料ネット・24時間ゴミ出し・寸法要確認"
+    },
+    "initialCosts": {
+      "source": "https://suumo.jp/chintai/bc_100542129305/",
+      "firstMonth": 150000,
+      "deposit": 143000,
+      "keyMoney": 143000,
+      "guaranteeInitial": 105000,
+      "guaranteeInitialAssumption": "70%を賃料管理費15万円に掛けた仮定、算定基礎要確認",
+      "keyExchange": 27500,
+      "monthlySupport": 1100,
+      "monthlyInsurance": 900,
+      "firstMonthExtras": 2000,
+      "knownSubtotal": 570500,
+      "knownSubtotalNote": "保証料の算定基礎と月額費の初回支払時期は仮定。駐輪シール1100円は別",
+      "unknown": [
+        "仲介手数料",
+        "日割り",
+        "清掃費と支払時期",
+        "その他必須費用",
+        "短期解約違約金",
+        "フリーレント"
+      ],
+      "bicycleSticker": 1100,
+      "continuingGuarantee": "13000円、支払時期要確認",
+      "renewalFee": 143000,
+      "monthlyTotalWithExtras": 152000,
+      "moveBudget": {
+        "moving": 70000,
+        "furniture": 30000,
+        "oldHomeReserve": 50000,
+        "knownPlusBudget": 720500,
+        "withBrokerageExample": 877800,
+        "notes": "節約想定、見積未取得。仲介1.1ヶ月なら157300円加算。その他未確認費用別。別社保証0.5ヶ月表記あり、適用条件要確認"
+      }
+    },
+    "links": [
+      {
+        "label": "HOME'S 恵比寿 201号室 12/21更新",
+        "url": "https://www.homes.co.jp/chintai/b-1259230153907/",
+        "status": "active"
+      },
+      {
+        "label": "SUUMO 201号室 12/18更新",
+        "url": "https://suumo.jp/chintai/bc_100542129305/",
+        "status": "active"
+      },
+      {
+        "label": "恵比寿不動産 201号室 12/19更新",
+        "url": "https://ebisu-fudousan.com/rent/22516/218738/",
+        "status": "active"
+      },
+      {
+        "label": "HOME'S タウンハウジング 201号室 12/17更新",
+        "url": "https://www.homes.co.jp/chintai/b-50400210344/",
+        "status": "active"
+      }
+    ],
+    "imageUrl": null,
+    "floorplanUrl": null,
+    "firstSeenAt": "2026-12-22T16:05:23+09:00",
+    "lastCheckedAt": "2026-12-22T16:05:23+09:00",
+    "updatedAt": "2026-12-22T16:05:23+09:00"
+  },
+  {
     "id": "asyl-court-nishimagome-ii-210",
     "name": "アジールコート西馬込Ⅱ",
     "room": "210号室",
