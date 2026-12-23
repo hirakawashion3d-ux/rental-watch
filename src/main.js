@@ -231,7 +231,88 @@ const examples=[
  {id:"example-south-hills",name:"サウスヒルズK",room:"202",rank:"CHECK",status:"needs_confirmation",summary:"11月10日の会話内調査例。管理費「－」を0円とはせず、二人入居・総額・募集は要確認。",rent:120000,area:38.5,layout:"2DK",stations:[{name:"馬込",minutes:12},{name:"西馬込",minutes:12}],lastCheckedAt:"2026-11-10T00:00:00+09:00",links:[{label:"HOME'S",url:"https://www.homes.co.jp/chintai/room/823585c9e7059a5b910cd44ba30de43ab0beedaa/"}]}
 ];
 for(const fresh of [{"id":"example-nishikoyama","floor":2,"totalFloors":5,"built":"1994-04","direction":"東","structure":"RC","features":{"cornerRoom":true,"rcStructure":true,"bathToilet":true,"indoorLaundry":true,"washstand":true,"autoLock":true,"elevator":true,"aircon":true,"washlet":true,"reheat":false,"southFacing":false,"parking":false,"petAllowed":false},"factSource":"https://www.homes.co.jp/chintai/b-1270350001645/","factCheckedAt":"2026-11-10","summary":"11月10日HOME'S公開本文確認。家賃＋管理費13.5万円。その他必須月額費用・申込有無は要確認。"},{"id":"example-south-hills","floor":2,"totalFloors":2,"built":"1994-05","direction":"南","structure":"木造","features":{"cornerRoom":true,"rcStructure":false,"bathToilet":true,"indoorLaundry":true,"autoLock":false,"aircon":true,"washlet":true,"reheat":true,"southFacing":true,"parking":false,"petAllowed":false,"monitor":true,"bicycle":true},"factSource":"https://www.homes.co.jp/chintai/room/823585c9e7059a5b910cd44ba30de43ab0beedaa/","factCheckedAt":"2026-11-10","summary":"11月10日HOME'S公開本文確認。木造・南向き最上階角部屋。管理費「－」は不明のまま。二人入居・申込有無は要確認。"}])Object.assign(examples.find(p=>p.id===fresh.id),fresh);
-Promise.all([fetch("data/properties.json",{cache:"no-cache"}),fetch("data/updates.json",{cache:"no-cache"})]).then(async([p,u])=>{if(!p.ok||!u.ok)throw Error("データを読み込めませんでした。再読み込みしてください。");properties=[...examples,...await p.json()];updates=await u.json();render()}).catch(e=>{document.querySelector("#fresh").textContent="取得できませんでした";document.querySelector("#overview").textContent=e.message});
+// Check the published files independently from the scheduled listing search.
+const pollMs=5*60*1000;
+const syncStatus=document.querySelector("#sync-status");
+const refreshButton=document.querySelector("#sync-now");
+let busy=false,previousSnapshot="",lastRequest=0,refreshPending=false;
+const statusTime=()=>new Date().toLocaleTimeString("ja-JP",{hour:"2-digit",minute:"2-digit",timeZone:"Asia/Tokyo"});
+
+async function fetchList(name,version,signal){
+ const response=await fetch("data/"+name+".json?refresh="+version,{cache:"no-store",signal});
+ if(!response.ok)throw Error("HTTP "+response.status);
+ const list=await response.json();
+ if(!Array.isArray(list)||list.some(item=>!item||typeof item!=="object"))throw Error("Invalid listing data");
+ return list;
+}
+
+function showSnapshot(list,history){
+ // Do not interrupt someone reading details or reset an open disclosure.
+ const expanded=[...document.querySelectorAll(".property-card")].map(card=>[
+  card.id,[...card.querySelectorAll("details")].map(node=>node.open)
+ ]);
+ const oldProperties=properties,oldUpdates=updates;
+ try{
+  properties=[...examples,...list];
+  updates=history;
+  render();
+ }catch(error){
+  properties=oldProperties;
+  updates=oldUpdates;
+  if(previousSnapshot)render();
+  throw error;
+ }finally{
+  for(const [id,states] of expanded){
+   document.getElementById(id)?.querySelectorAll("details").forEach((node,i)=>{node.open=!!states[i]});
+  }
+ }
+}
+
+async function refreshSite(manual=false){
+ if(busy)return;
+ if(document.querySelector("#fact-editor").open){refreshPending=true;return;}
+ busy=true;
+ refreshButton.disabled=true;
+ syncStatus.textContent="公開データを確認中…";
+ lastRequest=Date.now();
+ const controller=new AbortController();
+ const timeout=setTimeout(()=>controller.abort(),20000);
+ try{
+  const [list,history]=await Promise.all(["properties","updates"].map(name=>fetchList(name,lastRequest,controller.signal)));
+  if(document.querySelector("#fact-editor").open){refreshPending=true;syncStatus.textContent="編集終了後に再確認します";return;}
+  const snapshot=JSON.stringify([list,history]);
+  const changed=snapshot!==previousSnapshot;
+  if(changed){
+   showSnapshot(list,history);
+   previousSnapshot=snapshot;
+  }
+  syncStatus.textContent="サイト同期 "+statusTime()+(manual&&!changed?"　変更なし":"");
+ }catch(error){
+  controller.abort();
+  syncStatus.textContent=previousSnapshot?"同期できませんでした。前回のデータを表示中":"同期できませんでした";
+  if(!previousSnapshot){
+   document.querySelector("#fresh").textContent="物件の確認日時は不明";
+   document.querySelector("#overview").textContent="公開データを取得できませんでした。自動で再試行します。";
+  }
+ }finally{
+  clearTimeout(timeout);
+  busy=false;
+  refreshButton.disabled=false;
+ }
+}
+function onReturn(){
+ if(!document.hidden&&Date.now()-lastRequest>15000)refreshSite();
+}
+refreshButton.addEventListener("click",()=>refreshSite(true));
+document.querySelector("#fact-editor").addEventListener("close",()=>{
+ if(refreshPending){refreshPending=false;refreshSite()}
+});
+document.addEventListener("visibilitychange",onReturn);
+window.addEventListener("pageshow",event=>{if(event.persisted)onReturn()});
+window.addEventListener("online",()=>{if(!document.hidden)refreshSite()});
+setInterval(()=>{if(!document.hidden)refreshSite()},pollMs);
+refreshSite();
+
 
 let editingId="";
 const numericFields=["rent","managementFee","area","deposit","keyMoney"];

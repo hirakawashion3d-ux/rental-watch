@@ -82,3 +82,11 @@ input,select,textarea,#sort{font-size:16px}
 .detail-grid{grid-template-columns:minmax(0,1fr)}
 .detail-grid dl>div{grid-template-columns:95px 1fr}
 }
+
+.sync-line,.sync-tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.sync-line{justify-content:space-between;margin:9px 0 13px}
+.sync-line #overview{padding:0}
+.sync-tools{font-size:12px;color:var(--muted)}
+#sync-now{font-size:13px;padding:7px 12px;border-radius:8px;color:var(--mint)}
+#sync-now:disabled{opacity:.55;cursor:progress}
+@media(max-width:700px){.sync-tools{justify-content:space-between;width:100%}.sync-line{gap:5px}}
