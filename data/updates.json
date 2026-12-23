@@ -1,5 +1,31 @@
 [
   {
+    "id": "u-20261223-1605-cracia-idz-nakamagome-201-new",
+    "propertyId": "cracia-idz-nakamagome-201",
+    "timestamp": "2026-12-23T16:05:23+09:00",
+    "type": "new",
+    "title": "クレイシアIDZ中馬込 201号室を新規確認",
+    "description": "月額13.9万円、敷礼各1ヶ月。2022年築RC、2階、2K25.52㎡、馬込徒歩10〜13分・長原12分。2027年1月下旬入居予定、現行2社の201号室と別媒体同条件を照合。南向き、ペット相談・ネット無料・24hゴミ。縦長の続き間と初期費用に難点。 契約小計51.29万円、引越し等15万円込み66.29万円＋未確認費用。",
+    "newValue": "139000円/月・25.52㎡・2K",
+    "links": [
+      {
+        "label": "HOME'S タウンハウジング201・12/23更新",
+        "url": "https://www.homes.co.jp/chintai/b-1331530559134/",
+        "status": "active"
+      },
+      {
+        "label": "HOME'S ハウスコム201・12/23更新・二人入居可",
+        "url": "https://www.homes.co.jp/chintai/b-37010810348963/",
+        "status": "active"
+      },
+      {
+        "label": "いい部屋ネット 同階同面積同額・12/20相当・号室非表示",
+        "url": "https://www.eheya.net/detail/300001713022686000001/",
+        "status": "active"
+      }
+    ]
+  },
+  {
     "id": "u-20261223-1005-asyl-court-nishimagome-ii-311-new",
     "propertyId": "asyl-court-nishimagome-ii-311",
     "timestamp": "2026-12-23T10:05:27+09:00",

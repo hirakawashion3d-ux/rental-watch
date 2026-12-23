@@ -1,5 +1,150 @@
 [
   {
+    "id": "cracia-idz-nakamagome-201",
+    "name": "クレイシアIDZ中馬込",
+    "room": "201号室",
+    "rank": "B",
+    "status": "active",
+    "summary": "月額13.9万円、敷礼各1ヶ月。2022年築RC、2階、2K25.52㎡、馬込徒歩10〜13分・長原12分。2027年1月下旬入居予定、現行2社の201号室と別媒体同条件を照合。南向き、ペット相談・ネット無料・24hゴミ。縦長の続き間と初期費用に難点。",
+    "address": "東京都大田区中馬込1丁目8-12",
+    "areaName": "馬込・中馬込",
+    "totalMonthlyCost": 139000,
+    "rent": 127000,
+    "managementFee": 12000,
+    "deposit": "1ヶ月（127000円）",
+    "keyMoney": 127000,
+    "layout": "2K（洋4.3帖・洋3.4帖表記、間取り画像では3.9帖）",
+    "area": 25.52,
+    "built": "2022-09",
+    "floor": 2,
+    "totalFloors": 5,
+    "direction": "南",
+    "stations": [
+      {
+        "name": "馬込駅",
+        "minutes": "10〜13"
+      },
+      {
+        "name": "長原駅",
+        "minutes": 12
+      },
+      {
+        "name": "旗の台駅",
+        "minutes": 15
+      }
+    ],
+    "commute": {
+      "meguro": "平日朝参考・馬込駅間15分＋徒歩10〜13分＝25〜28分、五反田1回乗換、出発待ち別",
+      "shinagawa": "12/23朝8:07→8:25の駅間18分＋徒歩10〜13分＝28〜31分、1回乗換、出発待ち別",
+      "nihonbashi": "平日朝浅草線駅間25〜26分＋徒歩10〜13分＝35〜39分、直通、出発待ち別"
+    },
+    "occupancy": {
+      "twoPeople": true,
+      "cohabitation": true,
+      "evidence": "HOME'Sハウスコム201号室12/23更新に二人入居可明記"
+    },
+    "amenities": [
+      "バストイレ別",
+      "独立洗面台",
+      "室内洗濯機置場",
+      "浴室乾燥",
+      "温水洗浄便座",
+      "インターネット無料",
+      "24時間ゴミ出し",
+      "オートロック",
+      "防犯カメラ",
+      "宅配ボックス",
+      "収納",
+      "2口ガスコンロ",
+      "エレベーター",
+      "南面バルコニー"
+    ],
+    "pet": "小型犬または猫1匹相談可、保証金2ヶ月（254000円）追加・退去時償却",
+    "soundproof": "具体的遮音性能未確認",
+    "layoutReview": {
+      "noJapaneseRoomEvidence": "HOME'Sハウスコム201の洋室2室・フローリング表記、間取画像で洋室2室・和室なしを確認",
+      "bedPosition": "バルコニー側4.3帖にベッド案。手前の洋室から通過する動線、ベッド実寸・収納干渉確認",
+      "deskPosition": "手前洋室に小型机・小型食卓の案。2台常設は難しい",
+      "diningPosition": "Kが廊下型、独立DK/LDKなし。冷蔵庫置場と通路の幅を確認",
+      "circulation": "縦長の続き間で玄関側から奥の寝室へ手前洋室を通過。共有空間と寝室を完全独立しにくい",
+      "bedSeparated": true,
+      "narrowRailroadLayout": "間取画像で縦長・続き間を確認",
+      "furnitureFlexibility": "低",
+      "coupleLiving": "ペット・設備は良いが面積、動線、初期費用のためB"
+    },
+    "buildingReview": {
+      "ageEvaluation": "2022年9〜10月築、約4年、媒体差あり",
+      "renovation": "築20年以内で必須対象外",
+      "plumbing": "未確認",
+      "commonAreaManagement": "防犯・宅配・ゴミ設備あり、管理実態未確認",
+      "earthquakeResistance": "耐震等級未確認",
+      "firstFloorRisk": "2階"
+    },
+    "availability": {
+      "occupancyStatus": "HOME'Sタウンハウジング・ハウスコムの現行201号室は価格・面積・入居時期一致、問い合わせ可能。タウンは居住中。いい部屋ネット同階同面積同額も現行、号室非表示。実空室・申込状況は電話未確認",
+      "moveInDate": "2027年1月下旬（予定）",
+      "listingUpdatedAt": "HOME'S2社12/23、いい部屋ネット12/20相当",
+      "phoneCheckRequired": true,
+      "consistency": "号室確定2社、価格・面積・入居時期一致。徒歩・築月・洋室帖数に差。角部屋はいい部屋ネット同条件掲載でのみ確認",
+      "urlCheck": "2026-12-23T16:05:23+09:00",
+      "notes": "正式見積、退去日・申込、角部屋・二面採光、家具実寸を要確認"
+    },
+    "initialCosts": {
+      "source": "https://www.homes.co.jp/chintai/b-37010810348963/",
+      "firstMonth": 139000,
+      "deposit": 127000,
+      "keyMoney": 127000,
+      "guaranteeInitial": 83400,
+      "keyExchange": 16500,
+      "insurance": 20000,
+      "knownSubtotal": 512900,
+      "knownSubtotalNote": "同一ハウスコム掲載。保証60%は賃料管理費を基礎と仮定、月額FASTも基礎なら84300円。FAST初月支払・清掃費時期は別。",
+      "unknown": [
+        "仲介手数料",
+        "日割り",
+        "清掃費支払時期",
+        "FAST初月支払時期",
+        "フリーレント",
+        "その他必須費用"
+      ],
+      "cleaningFee": 48400,
+      "monthlySupport": 1500,
+      "monthlyTotalWithExtras": 140500,
+      "annualGuarantee": 10000,
+      "renewalFee": 127000,
+      "shortTermPenalty": "365日以内：賃料管理費1ヶ月相当139000円",
+      "moveBudget": {
+        "moving": 70000,
+        "furniture": 30000,
+        "oldHomeReserve": 50000,
+        "knownPlusBudget": 662900,
+        "notes": "引越し等は仮予算。清掃費契約時なら711300円、FAST初月・仲介料等別。"
+      }
+    },
+    "links": [
+      {
+        "label": "HOME'S タウンハウジング201・12/23更新",
+        "url": "https://www.homes.co.jp/chintai/b-1331530559134/",
+        "status": "active"
+      },
+      {
+        "label": "HOME'S ハウスコム201・12/23更新・二人入居可",
+        "url": "https://www.homes.co.jp/chintai/b-37010810348963/",
+        "status": "active"
+      },
+      {
+        "label": "いい部屋ネット 同階同面積同額・12/20相当・号室非表示",
+        "url": "https://www.eheya.net/detail/300001713022686000001/",
+        "status": "active"
+      }
+    ],
+    "imageUrl": null,
+    "floorplanUrl": null,
+    "firstSeenAt": "2026-12-23T16:05:23+09:00",
+    "lastCheckedAt": "2026-12-23T16:05:23+09:00",
+    "updatedAt": "2026-12-23T16:05:23+09:00"
+  },
+  {
     "id": "asyl-court-nishimagome-ii-311",
     "name": "アジールコート西馬込Ⅱ",
     "room": "311号室",
