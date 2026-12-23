@@ -1,5 +1,29 @@
 [
   {
+    "id": "recheck-2026-12-24",
+    "propertyId": "system-current-list",
+    "timestamp": "2026-12-24T07:15:52+09:00",
+    "type": "recheck",
+    "title": "現行8住戸の募集再確認",
+    "description": "12/24 07:15 JST、全8住戸の個別募集ページと問い合わせ導線を再確認。賃料・敷礼・入居時期に有効な新規変化なし。210号室の設備・間取り情報補足と503の照合URL再取得を記録。実空室・申込有無は電話未確認。公開側JSONはWeb取得不能で前回の公開反映も未確認。"
+  },
+  {
+    "id": "u-20261224-0715-asyl-court-nishimagome-ii-210-details",
+    "propertyId": "asyl-court-nishimagome-ii-210",
+    "timestamp": "2026-12-24T07:15:52+09:00",
+    "type": "correction",
+    "title": "アジールコート西馬込Ⅱ 210号室の設備・間取り情報を補足",
+    "description": "ゼロヘヤ210で洋室2.7帖（旧参考2.6帖）とDK7.4帖を確認。HOME'S210の12/23更新にインターネット使用料無料の記載あり。新規の設備変更かは未確認。価格・募集状態は従来通り。"
+  },
+  {
+    "id": "u-20261224-0715-urbanex-fukagawa-sumiyoshi-iii-503-link",
+    "propertyId": "urbanex-fukagawa-sumiyoshi-iii-503",
+    "timestamp": "2026-12-24T07:15:52+09:00",
+    "type": "correction",
+    "title": "アーバネックス深川住吉Ⅲ 503号室の照合URL再取得",
+    "description": "前回取得不能だったWoman.CHINTAIの5階25.16㎡13.5万円の詳細を再取得。12/19更新・即入居表示。三井503は継続募集のため再掲載通知対象外。HOME'Sの13.6万円・居住中との差は継続。"
+  },
+  {
     "id": "recheck-2026-12-23",
     "timestamp": "2026-12-23T22:05:23+09:00",
     "type": "recheck",

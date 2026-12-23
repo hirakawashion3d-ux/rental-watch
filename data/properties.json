@@ -86,7 +86,7 @@
       "listingUpdatedAt": "HOME'S2社12/23",
       "phoneCheckRequired": true,
       "consistency": "号室確定2社、価格・面積・入居時期一致。徒歩・築月・洋室帖数に差。角部屋はいい部屋ネット同条件掲載でのみ確認",
-      "urlCheck": "2026-12-23T22:05:23+09:00 現行号室別ページで価格・問い合わせ導線再確認（実空室は未確認）",
+      "urlCheck": "2026-12-24T07:15:52+09:00 HOME'Sタウン・ハウスコム201（12/23更新）といい部屋ネット同条件を直接再確認。居住中／1月下旬予定、価格同じ。 実空室・申込は電話未確認。",
       "notes": "正式見積、退去日・申込、角部屋・二面採光、家具実寸を要確認"
     },
     "initialCosts": {
@@ -141,7 +141,7 @@
     "imageUrl": null,
     "floorplanUrl": null,
     "firstSeenAt": "2026-12-23T16:05:23+09:00",
-    "lastCheckedAt": "2026-12-23T22:05:23+09:00",
+    "lastCheckedAt": "2026-12-24T07:15:52+09:00",
     "updatedAt": "2026-12-23T16:05:23+09:00",
     "commuteMinutes": {
       "meguro": 28,
@@ -228,7 +228,7 @@
       "listingUpdatedAt": "R-net12/16、ハウスコム12/22",
       "phoneCheckRequired": true,
       "consistency": "号室・価格・面積・方角一致、入居時期差",
-      "urlCheck": "2026-12-23T22:05:23+09:00 現行号室別ページで価格・問い合わせ導線再確認（実空室は未確認）",
+      "urlCheck": "2026-12-24T07:15:52+09:00 R-net311（12/16）とハウスコム0311（12/22）で価格・問い合わせ導線一致。即時／相談の差は継続。 実空室・申込は電話未確認。",
       "notes": "正式見積、空室、入居日、ペット、寸法を確認"
     },
     "initialCosts": {
@@ -275,7 +275,7 @@
     "imageUrl": null,
     "floorplanUrl": null,
     "firstSeenAt": "2026-12-23T10:05:27+09:00",
-    "lastCheckedAt": "2026-12-23T22:05:23+09:00",
+    "lastCheckedAt": "2026-12-24T07:15:52+09:00",
     "updatedAt": "2026-12-23T10:05:27+09:00",
     "commuteMinutes": {
       "meguro": 32,
@@ -366,10 +366,10 @@
     "availability": {
       "occupancyStatus": "現行3社の302号室に即入居・問い合わせ導線。ファーストレント空家、HOME'S同条件も空家。実空室・申込は電話未確認",
       "moveInDate": "即入居（現行掲載）",
-      "listingUpdatedAt": "ファーストレント12/22、ハウスコム12/22、HOME'S同条件12/23",
+      "listingUpdatedAt": "ファーストレント12/22（12/24 7時表示）、ハウスコム12/23、いい部屋ネット12/20相当、HOME'S同条件12/23",
       "phoneCheckRequired": true,
       "consistency": "現行号室・賃料・面積一致。過去のVision掲載は2027年2月中旬入居と異なるが直接取得不能、現在の条件根拠にはしない",
-      "urlCheck": "2026-12-23T22:05:23+09:00 現行号室別ページで価格・問い合わせ導線再確認（実空室は未確認）",
+      "urlCheck": "2026-12-24T07:15:52+09:00 ファーストレント302（12/24 7時表示・12/22更新）、ハウスコム302（12/23）、いい部屋ネット302、HOME'S同条件を再確認。空家・即時、価格同じ。 実空室・申込は電話未確認。",
       "notes": "仲介無料の適用・別会社記載の付帯費用・火災保険・清掃費・短期違約金・家具実寸を要確認"
     },
     "initialCosts": {
@@ -407,7 +407,7 @@
     },
     "links": [
       {
-        "label": "ファーストレント 302号室・12/22更新・12/23 7時表示・仲介無料",
+        "label": "ファーストレント302・12/22更新・12/24 7時表示・仲介無料",
         "url": "https://first-rent.jp/room/107814",
         "status": "active"
       },
@@ -417,12 +417,12 @@
         "status": "active"
       },
       {
-        "label": "ハウスコム 302号室・12/22更新",
+        "label": "ハウスコム302・12/23更新",
         "url": "https://www.housecom.jp/room_6115300/",
         "status": "active"
       },
       {
-        "label": "HOME'S 同階同面積・12/22更新",
+        "label": "HOME'S 同階同面積・12/23更新",
         "url": "https://www.homes.co.jp/chintai/room/4e89151641fd12d5bd5625207f3c715d4a4bcb7f/",
         "status": "active"
       }
@@ -430,7 +430,7 @@
     "imageUrl": null,
     "floorplanUrl": null,
     "firstSeenAt": "2026-12-23T07:05:22+09:00",
-    "lastCheckedAt": "2026-12-23T22:05:23+09:00",
+    "lastCheckedAt": "2026-12-24T07:15:52+09:00",
     "updatedAt": "2026-12-23T07:05:22+09:00",
     "commuteMinutes": {
       "meguro": 20,
@@ -524,10 +524,10 @@
     "availability": {
       "occupancyStatus": "HOME'Sタウン旧掲載終了、恵比寿HOME'S12/23・SUUMO12/22は有効。実空室・申込は電話未確認",
       "moveInDate": "即時（掲載上）",
-      "listingUpdatedAt": "HOME'S恵比寿12/23、SUUMO12/22",
+      "listingUpdatedAt": "HOME'S恵比寿12/23、SUUMO12/23",
       "phoneCheckRequired": true,
-      "consistency": "HOME'Sタウン旧掲載終了、恵比寿HOME'S12/23・SUUMO12/22は有効",
-      "urlCheck": "2026-12-23T22:05:23+09:00 現行号室別ページで価格・問い合わせ導線再確認（実空室は未確認）",
+      "consistency": "HOME'Sタウン旧掲載終了、恵比寿HOME'S・SUUMOの12/23現行掲載と公式201を確認",
+      "urlCheck": "2026-12-24T07:15:52+09:00 HOME'S恵比寿201とSUUMO（ともに12/23）、恵比寿公式201を再確認。即時・同額。タウン旧掲載は終了のまま。 実空室・申込は電話未確認。",
       "notes": "申込・正式費用・角部屋・二面採光・無料ネット・24時間ゴミ出し・寸法要確認"
     },
     "initialCosts": {
@@ -566,12 +566,12 @@
     },
     "links": [
       {
-        "label": "HOME'S 恵比寿 201号室 12/21更新",
+        "label": "HOME'S 恵比寿201・12/23更新",
         "url": "https://www.homes.co.jp/chintai/b-1259230153907/",
         "status": "active"
       },
       {
-        "label": "SUUMO 201号室 12/18更新",
+        "label": "SUUMO 現行2階40.13㎡・12/23更新",
         "url": "https://suumo.jp/chintai/bc_100542129305/",
         "status": "active"
       },
@@ -590,7 +590,7 @@
     "imageUrl": null,
     "floorplanUrl": null,
     "firstSeenAt": "2026-12-22T16:05:23+09:00",
-    "lastCheckedAt": "2026-12-23T22:05:23+09:00",
+    "lastCheckedAt": "2026-12-24T07:15:52+09:00",
     "updatedAt": "2026-12-23T22:05:23+09:00",
     "commuteMinutes": {
       "meguro": 25,
@@ -612,7 +612,7 @@
     "managementFee": 12000,
     "deposit": "1ヶ月（123000円）",
     "keyMoney": 123000,
-    "layout": "1DK（参考：DK7.4帖＋洋室2.6帖、WIC）",
+    "layout": "1DK（ゼロヘヤ210：DK7.4帖＋洋室2.7帖、旧参考2.6帖・実寸未確認）",
     "area": 25.28,
     "built": "2022-02",
     "floor": 2,
@@ -647,13 +647,14 @@
       "ウォークインクローゼット",
       "シューズボックス",
       "全居室フローリング",
-      "敷地内ゴミ置場"
+      "敷地内ゴミ置場",
+      "インターネット無料（HOME'S210）"
     ],
     "pet": "現行確定条件未確認",
     "soundproof": "RCだが具体的遮音仕様・楽器相談・二重サッシ等未確認",
     "layoutReview": {
-      "noJapaneseRoomEvidence": "いい部屋ネット同階同面積に全居室フローリング、ハウスコム0210に間取り図あり",
-      "bedPosition": "洋室にベッドを置き寝室分離。参考2.6帖でダブルは難しい可能性、寸法未確認",
+      "noJapaneseRoomEvidence": "ゼロヘヤ210の間取り内訳DK7.4帖・洋室2.7帖。いい部屋ネット同条件に全居室フローリング。",
+      "bedPosition": "ゼロヘヤ210の洋室2.7帖（旧参考2.6帖）。ダブルは難しい可能性、寸法未確認",
       "deskPosition": "DK壁際に小型机1台を優先",
       "diningPosition": "小型食卓と冷蔵庫・食器棚設置後の幅を確認",
       "circulation": "寝室分離できるが25.28㎡で大型机2台とダブルベッドは厳しい可能性",
@@ -673,10 +674,10 @@
     "availability": {
       "occupancyStatus": "4媒体で問い合わせ可能。ゼロヘヤ即時、他社相談・HOME'S居住中",
       "moveInDate": "即時／相談（媒体差）",
-      "listingUpdatedAt": "ハウスコム12/22、ゼロヘヤ12/23、HOME'S12/23、いい部屋ネット12/21相当",
+      "listingUpdatedAt": "ハウスコム12/23、ゼロヘヤ直接再確認、HOME'S12/23、いい部屋ネット12/21相当",
       "phoneCheckRequired": true,
       "consistency": "号室・賃料・面積一致、入居時期・向き・築月に媒体差。仲介料も媒体差",
-      "urlCheck": "2026-12-23T22:05:23+09:00 現行号室別ページで価格・問い合わせ導線再確認（実空室は未確認）",
+      "urlCheck": "2026-12-24T07:15:52+09:00 ハウスコム0210（12/23）、ゼロヘヤ210、HOME'S210（12/23）、いい部屋ネット同条件を再確認。即時／相談・居住中の差は継続。 実空室・申込は電話未確認。",
       "notes": "申込有無・退去予定・方角・正式入居日・清掃費支払時期・鍵代・保険・家具実寸を確認"
     },
     "initialCosts": {
@@ -710,7 +711,7 @@
     },
     "links": [
       {
-        "label": "ハウスコム 0210号室 12/21更新・二人入居可",
+        "label": "ハウスコム0210・12/23更新・二人入居可",
         "url": "https://www.housecom.jp/room_6101091/",
         "status": "active"
       },
@@ -725,7 +726,7 @@
         "status": "active"
       },
       {
-        "label": "HOME'S 210号室 12/21更新・居住中",
+        "label": "HOME'S 210・12/23更新・居住中",
         "url": "https://www.homes.co.jp/chintai/b-1110480205297/",
         "status": "active"
       }
@@ -733,8 +734,8 @@
     "imageUrl": null,
     "floorplanUrl": null,
     "firstSeenAt": "2026-12-22T10:05:24+09:00",
-    "lastCheckedAt": "2026-12-23T22:05:23+09:00",
-    "updatedAt": "2026-12-22T10:05:24+09:00",
+    "lastCheckedAt": "2026-12-24T07:15:52+09:00",
+    "updatedAt": "2026-12-24T07:15:52+09:00",
     "commuteMinutes": {
       "meguro": 30,
       "shinagawa": 33,
@@ -821,10 +822,10 @@
     "availability": {
       "occupancyStatus": "ハウスコム号室・価格非表示、SUUMO205号室とゼロヘヤは有効。実空室・申込は電話未確認",
       "moveInDate": "即時",
-      "listingUpdatedAt": "SUUMO12/22、ゼロヘヤ12/19",
+      "listingUpdatedAt": "SUUMO12/23、ゼロヘヤ直接再確認",
       "phoneCheckRequired": true,
       "consistency": "ハウスコム号室・価格非表示、SUUMO205号室とゼロヘヤは有効",
-      "urlCheck": "2026-12-23T22:05:23+09:00 現行号室別ページで価格・問い合わせ導線再確認（実空室は未確認）",
+      "urlCheck": "2026-12-24T07:15:52+09:00 SUUMO205（12/23）、ゼロヘヤ205を再確認。即時・敷礼ゼロ・同額。ハウスコムは号室非表示のまま。 実空室・申込は電話未確認。",
       "notes": "契約時費用、清掃費支払時期、短期違約金、鍵代、保証料、ペット、家具寸法を確認"
     },
     "initialCosts": {
@@ -860,7 +861,7 @@
         "status": "active"
       },
       {
-        "label": "SUUMO 205号室 12/20更新",
+        "label": "SUUMO205・12/23更新",
         "url": "https://suumo.jp/chintai/jnc_000111457757/?bc=100539772344&smk=r07",
         "status": "active"
       },
@@ -874,7 +875,7 @@
     "imageUrl": null,
     "floorplanUrl": null,
     "firstSeenAt": "2026-12-21T22:05:23+09:00",
-    "lastCheckedAt": "2026-12-23T22:05:23+09:00",
+    "lastCheckedAt": "2026-12-24T07:15:52+09:00",
     "updatedAt": "2026-12-23T22:05:23+09:00",
     "commuteMinutes": {
       "meguro": 20,
@@ -976,10 +977,10 @@
     "availability": {
       "occupancyStatus": "募集中・即入居と居住中の掲載差あり",
       "moveInDate": "即入居／相談（媒体差）",
-      "listingUpdatedAt": "三井12/23、HOME'S同条件現行（13.6万円・居住中）",
+      "listingUpdatedAt": "三井現行、Woman.CHINTAI12/19、HOME'S同条件現行",
       "phoneCheckRequired": true,
       "consistency": "HOME'S 12/21更新の同階同面積は賃料13.6万円・居住中・入居相談。三井とWoman.CHINTAIは13.5万円・礼0、即案内/即入居。別のHOME'S旧募集終了は現行同一号室が複数確認できるため除外根拠としない。",
-      "urlCheck": "2026-12-23T22:05:23+09:00 現行号室別ページで価格・問い合わせ導線再確認（実空室は未確認）",
+      "urlCheck": "2026-12-24T07:15:52+09:00 三井503、Woman.CHINTAI（12/19、同階同面積）、HOME'S同条件を再確認。賃料13.5万／13.6万、即時／居住中の差は継続。 実空室・申込は電話未確認。",
       "notes": "申込有無・正式入居時期・ペット条件・初期費用・家具実寸を要確認。"
     },
     "links": [
@@ -991,8 +992,8 @@
       {
         "label": "CHINTAI系 現行同一条件・二人入居可",
         "url": "https://woman.chintai/w-C010100131110950073326000001/",
-        "status": "unknown",
-        "note": "12/23直接取得不能。終了断定せず、三井の号室別現行ページ確認済み。"
+        "status": "active",
+        "note": "12/24直接取得再開、12/19更新・同階同面積同額、号室非表示。物件自体の再募集ではない。"
       },
       {
         "label": "HOME'S 現行照合",
@@ -1003,8 +1004,8 @@
     "imageUrl": null,
     "floorplanUrl": null,
     "firstSeenAt": "2026-09-11T06:53:14+09:00",
-    "lastCheckedAt": "2026-12-23T22:05:23+09:00",
-    "updatedAt": "2026-12-23T22:05:23+09:00",
+    "lastCheckedAt": "2026-12-24T07:15:52+09:00",
+    "updatedAt": "2026-12-24T07:15:52+09:00",
     "initialCosts": {
       "source": "https://www.mitsui-chintai.co.jp/rf/tatemono/10177/503",
       "firstMonth": 145000,
@@ -1120,7 +1121,7 @@
       "listingUpdatedAt": "三井12/23、HOME'S12/23",
       "phoneCheckRequired": true,
       "consistency": "三井・CHINTAI・HOME'Sで現行賃料一致。HOME'Sの一部にペット相談非該当表示、三井・CHINTAIは相談可。正式条件要確認。",
-      "urlCheck": "2026-12-23T22:05:23+09:00 現行号室別ページで価格・問い合わせ導線再確認（実空室は未確認）",
+      "urlCheck": "2026-12-24T07:15:52+09:00 三井802とHOME'S802（12/23）を直接再確認。同額・礼金ゼロ。CHINTAIは取得不能、終了とは断定せず。 実空室・申込は電話未確認。",
       "notes": "申込有無・正式入居時期・ペット条件・初期費用・家具実寸を要確認。"
     },
     "links": [
@@ -1144,7 +1145,7 @@
     "imageUrl": null,
     "floorplanUrl": null,
     "firstSeenAt": "2026-09-11T06:53:14+09:00",
-    "lastCheckedAt": "2026-12-23T22:05:23+09:00",
+    "lastCheckedAt": "2026-12-24T07:15:52+09:00",
     "updatedAt": "2026-12-23T22:05:23+09:00",
     "priceAlternatives": [],
     "initialCosts": {
