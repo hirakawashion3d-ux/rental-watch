@@ -1,5 +1,134 @@
 [
   {
+    "id": "asyl-court-nishimagome-ii-311",
+    "name": "アジールコート西馬込Ⅱ",
+    "room": "311号室",
+    "rank": "HOLD",
+    "status": "needs_confirmation",
+    "summary": "月額13.5万円、敷礼各1ヶ月、仲介無料（R-net）、2022年築RC、3階、1DK26.22㎡。西馬込徒歩9分。現行2社号室一致、即時と相談の差あり保留・要電話確認。洋室2.5帖で家具制約大。",
+    "address": "東京都大田区南馬込6-10-9",
+    "areaName": "西馬込・南馬込",
+    "totalMonthlyCost": 135000,
+    "rent": 123000,
+    "managementFee": 12000,
+    "deposit": "1ヶ月（123000円）",
+    "keyMoney": 123000,
+    "layout": "1DK（洋2.5帖・D5.4帖・K2.1帖）",
+    "area": 26.22,
+    "built": "2022-02",
+    "floor": 3,
+    "totalFloors": 5,
+    "direction": "東",
+    "stations": [
+      {
+        "name": "西馬込駅",
+        "minutes": 9
+      }
+    ],
+    "commute": {
+      "meguro": "徒歩込み約27〜32分、五反田1回乗換、参考経路・待ちによる概算",
+      "shinagawa": "徒歩込み約29〜34分、泉岳寺または五反田1回乗換、別時間帯経路参考",
+      "nihonbashi": "12/22平日朝の浅草線時刻表参考・駅間25〜26分＋徒歩9分、乗換0、待ち別"
+    },
+    "occupancy": {
+      "twoPeople": true,
+      "cohabitation": true,
+      "evidence": "ハウスコム0311号室12/22更新に2人入居可明記"
+    },
+    "amenities": [
+      "バス・トイレ別",
+      "独立洗面台",
+      "室内洗濯機置場",
+      "浴室乾燥",
+      "温水洗浄便座",
+      "オートロック",
+      "防犯カメラ",
+      "宅配ボックス",
+      "インターネット無料（R-net）",
+      "クローゼット",
+      "エレベーター",
+      "敷地内ゴミ置場",
+      "フローリング",
+      "2口以上ガスコンロ"
+    ],
+    "pet": "未確認",
+    "soundproof": "具体的遮音仕様未確認",
+    "layoutReview": {
+      "noJapaneseRoomEvidence": "同一311の間取り内訳は洋2.5・D5.4・K2.1、フローリング表記、間取図掲載。実寸未確認",
+      "bedPosition": "洋室2.5帖はダブルベッド困難な可能性。実寸確認",
+      "deskPosition": "D5.4帖壁際に小型机1台を優先",
+      "diningPosition": "小型食卓・冷蔵庫設置後の通路確認",
+      "circulation": "寝室分離可だが洋室・共有空間とも狭い",
+      "bedSeparated": true,
+      "narrowRailroadLayout": "未確認",
+      "furnitureFlexibility": "低",
+      "coupleLiving": "月額は予算内だが広さと初期費用が難点"
+    },
+    "buildingReview": {
+      "ageEvaluation": "築約4年、2月/3月媒体差",
+      "renovation": "築20年以内で対象外",
+      "plumbing": "未確認",
+      "commonAreaManagement": "設備・管理人表記あり、実態未確認",
+      "earthquakeResistance": "R-net耐震表記、等級未確認",
+      "firstFloorRisk": "3階"
+    },
+    "availability": {
+      "occupancyStatus": "2社現行個別ページ、R-net即時・ハウスコム相談、旧HOME'S11.9万円掲載は終了または古い。実空室・申込は電話未確認",
+      "moveInDate": "即時／相談（媒体差）",
+      "listingUpdatedAt": "R-net12/16、ハウスコム12/22",
+      "phoneCheckRequired": true,
+      "consistency": "号室・価格・面積・方角一致、入居時期差",
+      "urlCheck": "2026-12-23T10:05:27+09:00",
+      "notes": "正式見積、空室、入居日、ペット、寸法を確認"
+    },
+    "initialCosts": {
+      "source": "https://www.rnt.co.jp/room/detail/309578/",
+      "firstMonth": 135000,
+      "deposit": 123000,
+      "keyMoney": 123000,
+      "brokerage": 0,
+      "guaranteeInitial": 67500,
+      "knownSubtotal": 448500,
+      "knownSubtotalNote": "R-net仲介無料とハウスコム保証50%（連保無）を併用した試算。連保有30%なら40500円、適用要確認",
+      "unknown": [
+        "火災保険",
+        "鍵交換",
+        "清掃費と支払時期",
+        "その他必須費用",
+        "日割り",
+        "短期解約違約金",
+        "フリーレント"
+      ],
+      "monthlyAccountTransfer": 220,
+      "continuingGuarantee": "1年毎25%（ハウスコム）",
+      "renewalFee": 123000,
+      "moveBudget": {
+        "moving": 70000,
+        "furniture": 30000,
+        "oldHomeReserve": 50000,
+        "knownPlusBudget": 598500,
+        "notes": "節約想定・見積未取得、未確認契約費用別"
+      }
+    },
+    "links": [
+      {
+        "label": "R-net 311号室・12/16更新・即時・仲介無料",
+        "url": "https://www.rnt.co.jp/room/detail/309578/",
+        "status": "active"
+      },
+      {
+        "label": "ハウスコム 0311号室・12/22更新・二人入居可・相談",
+        "url": "https://www.housecom.jp/room_5547250/",
+        "status": "active"
+      }
+    ],
+    "imageUrl": null,
+    "floorplanUrl": null,
+    "firstSeenAt": "2026-12-23T10:05:27+09:00",
+    "lastCheckedAt": "2026-12-23T10:05:27+09:00",
+    "updatedAt": "2026-12-23T10:05:27+09:00"
+  },
+  {
     "id": "m-residence-magome-302",
     "name": "Mレジデンス",
     "room": "302号室",

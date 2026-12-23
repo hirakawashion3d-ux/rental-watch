@@ -1,5 +1,26 @@
 [
   {
+    "id": "u-20261223-1005-asyl-court-nishimagome-ii-311-new",
+    "propertyId": "asyl-court-nishimagome-ii-311",
+    "timestamp": "2026-12-23T10:05:27+09:00",
+    "type": "new",
+    "title": "アジールコート西馬込Ⅱ 311号室 新規・要電話確認",
+    "description": "月額13.5万円、敷礼各1ヶ月、仲介無料（R-net）、2022年築RC、3階、1DK26.22㎡。西馬込徒歩9分。現行2社号室一致、即時と相談の差あり保留・要電話確認。洋室2.5帖で家具制約大。 契約小計44.85万円（仲介無料と保証50%の併用仮定）、引越し等15万円込み59.85万円＋未確認費用。",
+    "newValue": "135000円/月、26.22㎡、仲介無料・保留",
+    "links": [
+      {
+        "label": "R-net 311号室・12/16更新・即時・仲介無料",
+        "url": "https://www.rnt.co.jp/room/detail/309578/",
+        "status": "active"
+      },
+      {
+        "label": "ハウスコム 0311号室・12/22更新・二人入居可・相談",
+        "url": "https://www.housecom.jp/room_5547250/",
+        "status": "active"
+      }
+    ]
+  },
+  {
     "id": "u-20261223-0705-m-residence-magome-302-new",
     "propertyId": "m-residence-magome-302",
     "timestamp": "2026-12-23T07:05:22+09:00",
