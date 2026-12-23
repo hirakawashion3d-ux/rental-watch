@@ -1,5 +1,28 @@
 [
   {
+    "id": "recheck-2026-12-23",
+    "timestamp": "2026-12-23T22:05:23+09:00",
+    "type": "recheck",
+    "title": "現行8住戸の募集再確認",
+    "description": "12/23 22:05 JST、8住戸の現行個別ページにて価格・問い合わせ導線を再確認。賃料・敷礼に有効な改善なし。通勤上限は既存の徒歩込み参考値を数値化（住吉は平日朝時刻指定未検証）。一部仲介の掲載終了・号室非表示は別の現行掲載で補完。新規候補メルヴェーユ馬込204は号室明記の掲載終了・匿名掲載のみのため不採用。実空室・申込は電話未確認。"
+  },
+  {
+    "id": "u-20261223-2205-maison-de-grace-magome-205-link",
+    "propertyId": "maison-de-grace-magome-205",
+    "timestamp": "2026-12-23T22:05:23+09:00",
+    "type": "correction",
+    "title": "メゾン・ド・グラース馬込 205号室 掲載URL再確認",
+    "description": "ハウスコム号室・価格非表示、SUUMO205号室とゼロヘヤは有効。住戸自体は除外せず。"
+  },
+  {
+    "id": "u-20261223-2205-alleyway-togoshi-201-link",
+    "propertyId": "alleyway-togoshi-201",
+    "timestamp": "2026-12-23T22:05:23+09:00",
+    "type": "correction",
+    "title": "アリウェイ戸越 201号室 掲載URL再確認",
+    "description": "HOME'Sタウン旧掲載終了、恵比寿HOME'S12/23・SUUMO12/22は有効。住戸自体は除外せず。"
+  },
+  {
     "id": "u-20261223-1605-cracia-idz-nakamagome-201-new",
     "propertyId": "cracia-idz-nakamagome-201",
     "timestamp": "2026-12-23T16:05:23+09:00",

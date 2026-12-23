@@ -83,10 +83,10 @@
     "availability": {
       "occupancyStatus": "HOME'Sタウンハウジング・ハウスコムの現行201号室は価格・面積・入居時期一致、問い合わせ可能。タウンは居住中。いい部屋ネット同階同面積同額も現行、号室非表示。実空室・申込状況は電話未確認",
       "moveInDate": "2027年1月下旬（予定）",
-      "listingUpdatedAt": "HOME'S2社12/23、いい部屋ネット12/20相当",
+      "listingUpdatedAt": "HOME'S2社12/23",
       "phoneCheckRequired": true,
       "consistency": "号室確定2社、価格・面積・入居時期一致。徒歩・築月・洋室帖数に差。角部屋はいい部屋ネット同条件掲載でのみ確認",
-      "urlCheck": "2026-12-23T16:05:23+09:00",
+      "urlCheck": "2026-12-23T22:05:23+09:00 現行号室別ページで価格・問い合わせ導線再確認（実空室は未確認）",
       "notes": "正式見積、退去日・申込、角部屋・二面採光、家具実寸を要確認"
     },
     "initialCosts": {
@@ -141,8 +141,13 @@
     "imageUrl": null,
     "floorplanUrl": null,
     "firstSeenAt": "2026-12-23T16:05:23+09:00",
-    "lastCheckedAt": "2026-12-23T16:05:23+09:00",
-    "updatedAt": "2026-12-23T16:05:23+09:00"
+    "lastCheckedAt": "2026-12-23T22:05:23+09:00",
+    "updatedAt": "2026-12-23T16:05:23+09:00",
+    "commuteMinutes": {
+      "meguro": 28,
+      "shinagawa": 31,
+      "nihonbashi": 39
+    }
   },
   {
     "id": "asyl-court-nishimagome-ii-311",
@@ -223,7 +228,7 @@
       "listingUpdatedAt": "R-net12/16、ハウスコム12/22",
       "phoneCheckRequired": true,
       "consistency": "号室・価格・面積・方角一致、入居時期差",
-      "urlCheck": "2026-12-23T10:05:27+09:00",
+      "urlCheck": "2026-12-23T22:05:23+09:00 現行号室別ページで価格・問い合わせ導線再確認（実空室は未確認）",
       "notes": "正式見積、空室、入居日、ペット、寸法を確認"
     },
     "initialCosts": {
@@ -270,8 +275,13 @@
     "imageUrl": null,
     "floorplanUrl": null,
     "firstSeenAt": "2026-12-23T10:05:27+09:00",
-    "lastCheckedAt": "2026-12-23T10:05:27+09:00",
-    "updatedAt": "2026-12-23T10:05:27+09:00"
+    "lastCheckedAt": "2026-12-23T22:05:23+09:00",
+    "updatedAt": "2026-12-23T10:05:27+09:00",
+    "commuteMinutes": {
+      "meguro": 32,
+      "shinagawa": 34,
+      "nihonbashi": 35
+    }
   },
   {
     "id": "m-residence-magome-302",
@@ -356,10 +366,10 @@
     "availability": {
       "occupancyStatus": "現行3社の302号室に即入居・問い合わせ導線。ファーストレント空家、HOME'S同条件も空家。実空室・申込は電話未確認",
       "moveInDate": "即入居（現行掲載）",
-      "listingUpdatedAt": "ファーストレント12/22、ハウスコム12/22、いい部屋ネット12/20、HOME'S同条件12/22",
+      "listingUpdatedAt": "ファーストレント12/22、ハウスコム12/22、HOME'S同条件12/23",
       "phoneCheckRequired": true,
       "consistency": "現行号室・賃料・面積一致。過去のVision掲載は2027年2月中旬入居と異なるが直接取得不能、現在の条件根拠にはしない",
-      "urlCheck": "2026-12-23T07:05:22+09:00",
+      "urlCheck": "2026-12-23T22:05:23+09:00 現行号室別ページで価格・問い合わせ導線再確認（実空室は未確認）",
       "notes": "仲介無料の適用・別会社記載の付帯費用・火災保険・清掃費・短期違約金・家具実寸を要確認"
     },
     "initialCosts": {
@@ -420,8 +430,13 @@
     "imageUrl": null,
     "floorplanUrl": null,
     "firstSeenAt": "2026-12-23T07:05:22+09:00",
-    "lastCheckedAt": "2026-12-23T07:05:22+09:00",
-    "updatedAt": "2026-12-23T07:05:22+09:00"
+    "lastCheckedAt": "2026-12-23T22:05:23+09:00",
+    "updatedAt": "2026-12-23T07:05:22+09:00",
+    "commuteMinutes": {
+      "meguro": 20,
+      "shinagawa": 26,
+      "nihonbashi": 31
+    }
   },
   {
     "id": "alleyway-togoshi-201",
@@ -507,12 +522,12 @@
       "firstFloorRisk": "2階"
     },
     "availability": {
-      "occupancyStatus": "201号室の現行4ページに即入居・問い合わせ導線。別会社旧掲載1件終了、現在の複数掲載と照合。実空室・申込は未確認",
+      "occupancyStatus": "HOME'Sタウン旧掲載終了、恵比寿HOME'S12/23・SUUMO12/22は有効。実空室・申込は電話未確認",
       "moveInDate": "即時（掲載上）",
-      "listingUpdatedAt": "HOME'S恵比寿12/21、SUUMO12/18、恵比寿不動産12/19、HOME'Sタウン12/17",
+      "listingUpdatedAt": "HOME'S恵比寿12/23、SUUMO12/22",
       "phoneCheckRequired": true,
-      "consistency": "現行の号室・価格・面積・階数・敷礼一致。旧掲載終了あり、号室不明別掲載に価格差。",
-      "urlCheck": "2026-12-22T16:05:23+09:00",
+      "consistency": "HOME'Sタウン旧掲載終了、恵比寿HOME'S12/23・SUUMO12/22は有効",
+      "urlCheck": "2026-12-23T22:05:23+09:00 現行号室別ページで価格・問い合わせ導線再確認（実空室は未確認）",
       "notes": "申込・正式費用・角部屋・二面採光・無料ネット・24時間ゴミ出し・寸法要確認"
     },
     "initialCosts": {
@@ -568,14 +583,20 @@
       {
         "label": "HOME'S タウンハウジング 201号室 12/17更新",
         "url": "https://www.homes.co.jp/chintai/b-50400210344/",
-        "status": "active"
+        "status": "ended",
+        "note": "12/23 個別掲載終了。別の現行同号室ページは有効。"
       }
     ],
     "imageUrl": null,
     "floorplanUrl": null,
     "firstSeenAt": "2026-12-22T16:05:23+09:00",
-    "lastCheckedAt": "2026-12-22T16:05:23+09:00",
-    "updatedAt": "2026-12-22T16:05:23+09:00"
+    "lastCheckedAt": "2026-12-23T22:05:23+09:00",
+    "updatedAt": "2026-12-23T22:05:23+09:00",
+    "commuteMinutes": {
+      "meguro": 25,
+      "shinagawa": 27,
+      "nihonbashi": 35
+    }
   },
   {
     "id": "asyl-court-nishimagome-ii-210",
@@ -652,10 +673,10 @@
     "availability": {
       "occupancyStatus": "4媒体で問い合わせ可能。ゼロヘヤ即時、他社相談・HOME'S居住中",
       "moveInDate": "即時／相談（媒体差）",
-      "listingUpdatedAt": "ハウスコム・いい部屋ネット・HOME'S 12/21、ゼロヘヤ12/9確認",
+      "listingUpdatedAt": "ハウスコム12/22、ゼロヘヤ12/23、HOME'S12/23、いい部屋ネット12/21相当",
       "phoneCheckRequired": true,
       "consistency": "号室・賃料・面積一致、入居時期・向き・築月に媒体差。仲介料も媒体差",
-      "urlCheck": "2026-12-22T10:05:24+09:00",
+      "urlCheck": "2026-12-23T22:05:23+09:00 現行号室別ページで価格・問い合わせ導線再確認（実空室は未確認）",
       "notes": "申込有無・退去予定・方角・正式入居日・清掃費支払時期・鍵代・保険・家具実寸を確認"
     },
     "initialCosts": {
@@ -712,8 +733,13 @@
     "imageUrl": null,
     "floorplanUrl": null,
     "firstSeenAt": "2026-12-22T10:05:24+09:00",
-    "lastCheckedAt": "2026-12-22T10:05:24+09:00",
-    "updatedAt": "2026-12-22T10:05:24+09:00"
+    "lastCheckedAt": "2026-12-23T22:05:23+09:00",
+    "updatedAt": "2026-12-22T10:05:24+09:00",
+    "commuteMinutes": {
+      "meguro": 30,
+      "shinagawa": 33,
+      "nihonbashi": 35
+    }
   },
   {
     "id": "maison-de-grace-magome-205",
@@ -793,12 +819,12 @@
       "firstFloorRisk": "2階"
     },
     "availability": {
-      "occupancyStatus": "3社即入居・問い合わせ可能表示。実空室・申込有無は電話確認",
+      "occupancyStatus": "ハウスコム号室・価格非表示、SUUMO205号室とゼロヘヤは有効。実空室・申込は電話未確認",
       "moveInDate": "即時",
-      "listingUpdatedAt": "SUUMO 2026-12-20、ハウスコム2026-12-18、ゼロヘヤ情報確認2026-12-19",
+      "listingUpdatedAt": "SUUMO12/22、ゼロヘヤ12/19",
       "phoneCheckRequired": true,
-      "consistency": "号室・賃料・管理費・面積・階・敷礼一致。築月/駅徒歩に軽微な差",
-      "urlCheck": "2026-12-21T22:05:23+09:00 3社個別ページ直接取得",
+      "consistency": "ハウスコム号室・価格非表示、SUUMO205号室とゼロヘヤは有効",
+      "urlCheck": "2026-12-23T22:05:23+09:00 現行号室別ページで価格・問い合わせ導線再確認（実空室は未確認）",
       "notes": "契約時費用、清掃費支払時期、短期違約金、鍵代、保証料、ペット、家具寸法を確認"
     },
     "initialCosts": {
@@ -841,14 +867,20 @@
       {
         "label": "ハウスコム 205号室 12/18更新",
         "url": "https://www.housecom.jp/room_5978500/",
-        "status": "active"
+        "status": "invalid_url",
+        "note": "12/23 号室・価格非表示。同一205のSUUMO12/22とゼロヘヤは現行。"
       }
     ],
     "imageUrl": null,
     "floorplanUrl": null,
     "firstSeenAt": "2026-12-21T22:05:23+09:00",
-    "lastCheckedAt": "2026-12-21T22:05:23+09:00",
-    "updatedAt": "2026-12-21T22:05:23+09:00"
+    "lastCheckedAt": "2026-12-23T22:05:23+09:00",
+    "updatedAt": "2026-12-23T22:05:23+09:00",
+    "commuteMinutes": {
+      "meguro": 20,
+      "shinagawa": 28,
+      "nihonbashi": 31
+    }
   },
   {
     "id": "urbanex-fukagawa-sumiyoshi-iii-503",
@@ -937,17 +969,17 @@
       "ageEvaluation": "築約5年で通常評価",
       "renovation": "築浅のため特段不要",
       "plumbing": "築浅。更新履歴確認を必須とする年代ではない",
-      "commonAreaManagement": "オートロック・防犯カメラ・宅配BOX・エレベーター・24時間ゴミ出しを確認",
+      "commonAreaManagement": "グローバルコミュニティ株式会社 東京支社（管理実態未確認）",
       "earthquakeResistance": "耐震等級の明記は未確認",
       "firstFloorRisk": "5階のため該当なし"
     },
     "availability": {
       "occupancyStatus": "募集中・即入居と居住中の掲載差あり",
       "moveInDate": "即入居／相談（媒体差）",
-      "listingUpdatedAt": "三井 2026-12-21、CHINTAI系 2026-12-19、HOME'S 2026-12-21",
+      "listingUpdatedAt": "三井12/23、HOME'S同条件現行（13.6万円・居住中）",
       "phoneCheckRequired": true,
       "consistency": "HOME'S 12/21更新の同階同面積は賃料13.6万円・居住中・入居相談。三井とWoman.CHINTAIは13.5万円・礼0、即案内/即入居。別のHOME'S旧募集終了は現行同一号室が複数確認できるため除外根拠としない。",
-      "urlCheck": "2026-12-21T19:05:23+09:00 三井の賃貸の号室別詳細、CHINTAI系現行詳細、HOME'S直接ページを取得。問い合わせ導線確認。",
+      "urlCheck": "2026-12-23T22:05:23+09:00 現行号室別ページで価格・問い合わせ導線再確認（実空室は未確認）",
       "notes": "申込有無・正式入居時期・ペット条件・初期費用・家具実寸を要確認。"
     },
     "links": [
@@ -959,7 +991,8 @@
       {
         "label": "CHINTAI系 現行同一条件・二人入居可",
         "url": "https://woman.chintai/w-C010100131110950073326000001/",
-        "status": "active"
+        "status": "unknown",
+        "note": "12/23直接取得不能。終了断定せず、三井の号室別現行ページ確認済み。"
       },
       {
         "label": "HOME'S 現行照合",
@@ -970,8 +1003,8 @@
     "imageUrl": null,
     "floorplanUrl": null,
     "firstSeenAt": "2026-09-11T06:53:14+09:00",
-    "lastCheckedAt": "2026-12-21T19:05:23+09:00",
-    "updatedAt": "2026-12-21T19:05:23+09:00",
+    "lastCheckedAt": "2026-12-23T22:05:23+09:00",
+    "updatedAt": "2026-12-23T22:05:23+09:00",
     "initialCosts": {
       "source": "https://www.mitsui-chintai.co.jp/rf/tatemono/10177/503",
       "firstMonth": 145000,
@@ -987,7 +1020,14 @@
       ],
       "cleaningAtMoveOut": 44000,
       "monthlyAccountTransfer": 220,
-      "shortTermPenalty": "1年未満解約：賃料1ヶ月＋フリーレント適用分（該当時）"
+      "shortTermPenalty": "1年未満解約：賃料1ヶ月＋フリーレント適用分（該当時）",
+      "annualGuarantee": 20000,
+      "renewalFee": 135000
+    },
+    "commuteMinutes": {
+      "meguro": 43,
+      "shinagawa": 37,
+      "nihonbashi": 27
     }
   },
   {
@@ -1070,17 +1110,17 @@
       "ageEvaluation": "2021年11月築・築約5年で通常評価",
       "renovation": "築浅のため必須確認対象外",
       "plumbing": "築浅のため更新履歴を必須としない",
-      "commonAreaManagement": "オートロック・防犯カメラ・宅配BOX・エレベーター・24時間ゴミ出しを確認",
+      "commonAreaManagement": "グローバルコミュニティ株式会社 東京支社（管理実態未確認）",
       "earthquakeResistance": "耐震等級は未確認",
       "firstFloorRisk": "8階のため該当なし"
     },
     "availability": {
       "occupancyStatus": "募集中・即入居表示",
       "moveInDate": "即入居（CHINTAI/HOME'S）、三井の入居可能日欄は9月下旬",
-      "listingUpdatedAt": "三井 2026-12-21、CHINTAI系 2026-12-20、HOME'S 2026-12-21",
+      "listingUpdatedAt": "三井12/23、HOME'S12/23",
       "phoneCheckRequired": true,
       "consistency": "三井・CHINTAI・HOME'Sで現行賃料一致。HOME'Sの一部にペット相談非該当表示、三井・CHINTAIは相談可。正式条件要確認。",
-      "urlCheck": "2026-12-21T19:05:23+09:00 三井の賃貸の号室別詳細、CHINTAI系現行詳細、HOME'S直接ページを取得。問い合わせ導線確認。",
+      "urlCheck": "2026-12-23T22:05:23+09:00 現行号室別ページで価格・問い合わせ導線再確認（実空室は未確認）",
       "notes": "申込有無・正式入居時期・ペット条件・初期費用・家具実寸を要確認。"
     },
     "links": [
@@ -1092,7 +1132,8 @@
       {
         "label": "CHINTAI系 現行同一条件・二人入居可",
         "url": "https://www.chintai.net/detail/bk/C010087040000005121573270001/",
-        "status": "active"
+        "status": "unknown",
+        "note": "12/23直接取得不能。終了断定せず、三井の号室別現行ページ確認済み。"
       },
       {
         "label": "HOME'S 現行照合",
@@ -1103,8 +1144,8 @@
     "imageUrl": null,
     "floorplanUrl": null,
     "firstSeenAt": "2026-09-11T06:53:14+09:00",
-    "lastCheckedAt": "2026-12-21T19:05:23+09:00",
-    "updatedAt": "2026-12-21T19:05:23+09:00",
+    "lastCheckedAt": "2026-12-23T22:05:23+09:00",
+    "updatedAt": "2026-12-23T22:05:23+09:00",
     "priceAlternatives": [],
     "initialCosts": {
       "source": "https://www.mitsui-chintai.co.jp/rf/tatemono/10177/802",
@@ -1121,7 +1162,14 @@
       ],
       "cleaningAtMoveOut": 44000,
       "monthlyAccountTransfer": 220,
-      "shortTermPenalty": "1年未満解約：賃料1ヶ月＋フリーレント適用分（該当時）"
+      "shortTermPenalty": "1年未満解約：賃料1ヶ月＋フリーレント適用分（該当時）",
+      "annualGuarantee": 20000,
+      "renewalFee": 136000
+    },
+    "commuteMinutes": {
+      "meguro": 43,
+      "shinagawa": 37,
+      "nihonbashi": 27
     }
   }
 ]
