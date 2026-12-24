@@ -1,5 +1,39 @@
 [
   {
+    "id": "recheck-2026-12-25",
+    "propertyId": "system-current-list",
+    "timestamp": "2026-12-25T07:05:25+09:00",
+    "type": "recheck",
+    "title": "既存8住戸の募集・写真再確認、新規1件",
+    "description": "既存8住戸の現行個別募集ページ・価格・問い合わせ導線を再確認、既存の通知対象変化なし。既存32画像のうち18枚直接取得、14枚はWeb取得不能（HTTP status不明、リンク切れ断定せず）。全4画像確認できた4住戸のみmedia.checkedAt更新、他4住戸の旧日時・画像リンク維持。新規ガリシア南馬込702の図面1・写真3枚直接確認。既存全住戸の実空室・申込は電話未確認。前回公開側両JSONはWeb取得不能。"
+  },
+  {
+    "id": "u-20261225-0705-galicia-minamimagome-702-new",
+    "propertyId": "galicia-minamimagome-702",
+    "timestamp": "2026-12-25T07:05:25+09:00",
+    "type": "new",
+    "title": "ガリシア南馬込702号室を新規確認",
+    "description": "月12.6万円・敷礼各11.4万円、2024年築RC、7階最上階・南向き、1DK28.46㎡、馬込5分。現行3媒体の702号室を直接照合。2027年2月中旬予定・居住中。契約判明分45.85万円（VISION電話仲介割引適用時）、引越し等込み60.85万円＋未確認費用。実空室・申込は電話確認。",
+    "newValue": "126000円/月、28.46㎡、B",
+    "links": [
+      {
+        "label": "VISION 702号室・12/21更新・電話問い合わせ仲介半額",
+        "url": "https://www.vision5.co.jp/ensen_v/station_v210/bknsta_v210095/%E3%82%AC%E3%83%AA%E3%82%B7%E3%82%A2%E5%8D%97%E9%A6%AC%E8%BE%BC/room110194491.html",
+        "status": "active"
+      },
+      {
+        "label": "HOME'S 702号室・12/24更新",
+        "url": "https://www.homes.co.jp/chintai/b-1499840117867/",
+        "status": "active"
+      },
+      {
+        "label": "スモッカ702号室・12/24掲載",
+        "url": "https://smocca.jp/bukken/detail/z_2_2541add4f96462a81b37efae8dda2afa",
+        "status": "active"
+      }
+    ]
+  },
+  {
     "id": "recheck-2026-12-24",
     "propertyId": "system-current-list",
     "timestamp": "2026-12-24T22:05:24+09:00",

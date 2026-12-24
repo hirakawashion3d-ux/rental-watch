@@ -1,5 +1,170 @@
 [
   {
+    "id": "galicia-minamimagome-702",
+    "name": "ガリシア南馬込",
+    "room": "702号室",
+    "rank": "B",
+    "status": "active",
+    "summary": "月額12.6万円、敷礼各1ヶ月。2024年築RC、最上7階、南向き1DK28.46㎡、馬込徒歩5分。現行3媒体で702号室照合、2027年2月中旬予定・居住中。ネット無料・24hゴミ。初期費用と縦長動線は注意。",
+    "address": "東京都大田区南馬込1丁目31-9",
+    "areaName": "馬込・南馬込",
+    "structure": "RC",
+    "totalMonthlyCost": 126000,
+    "rent": 114000,
+    "managementFee": 12000,
+    "deposit": 114000,
+    "keyMoney": 114000,
+    "layout": "1DK（DK7.1帖＋洋室4.3帖）",
+    "area": 28.46,
+    "built": "2024-02",
+    "floor": 7,
+    "totalFloors": 7,
+    "direction": "南",
+    "stations": [
+      {
+        "name": "馬込駅",
+        "minutes": 5
+      },
+      {
+        "name": "西馬込駅",
+        "minutes": "11〜12"
+      },
+      {
+        "name": "荏原町駅",
+        "minutes": 18
+      }
+    ],
+    "commute": {
+      "meguro": "平日朝駅間15分＋徒歩5分＝20分、五反田1回乗換（12/18 8:01→8:16の参考経路）、出発待ち別",
+      "shinagawa": "12/24 9:26→9:43の駅間17分（泉岳寺1回）または五反田経由23分＋徒歩5分＝22〜28分、待ち別",
+      "nihonbashi": "12/24 7:16→7:42駅間26分・浅草線直通、別経路23分・1回＋徒歩5分＝28〜31分、待ち別"
+    },
+    "commuteMinutes": {
+      "meguro": 20,
+      "shinagawa": 28,
+      "nihonbashi": 31
+    },
+    "occupancy": {
+      "twoPeople": true,
+      "evidence": "VISIONとスモッカの702号室に二人入居可明記。"
+    },
+    "amenities": [
+      "バス・トイレ別",
+      "独立洗面台",
+      "室内洗濯機置場",
+      "2口コンロ",
+      "全居室フローリング",
+      "インターネット無料",
+      "24時間ゴミ出し",
+      "宅配ボックス",
+      "オートロック",
+      "収納"
+    ],
+    "pet": "HOME'S不可・スモッカ相談の媒体差あり、要確認",
+    "soundproof": "RC造のみ。具体的遮音性能・二重サッシ・壁厚等未確認",
+    "layoutReview": {
+      "noJapaneseRoomEvidence": "HOME'S702の全室フローリング記載とDK・洋室のみの間取り図を直接確認",
+      "bedPosition": "洋室4.3帖にベッド案、ダブルと収納扉干渉は実寸確認",
+      "deskPosition": "DK7.1帖壁際に小型机案、大型机2台は厳しい",
+      "diningPosition": "DKに小型食卓、冷蔵庫と通路幅は確認",
+      "circulation": "縦長、DKを経由して奥の洋室へ移動。家具配置後の有効通路幅は未確認",
+      "bedSeparated": true,
+      "narrowRailroadLayout": true,
+      "furnitureFlexibility": "中〜低",
+      "coupleLiving": "寝室分離可能だが28㎡台。2人の作業スペースは内見確認"
+    },
+    "buildingReview": {
+      "ageEvaluation": "2024年2月築、約2年10ヶ月",
+      "renovation": "築浅のため必須対象外",
+      "plumbing": "未確認",
+      "commonAreaManagement": "設備あり、管理実態未確認",
+      "earthquakeResistance": "具体的耐震等級未確認",
+      "firstFloorRisk": "最上7階",
+      "sunlight": "南向き、実際の日当たり未確認"
+    },
+    "availability": {
+      "occupancyStatus": "現行3媒体702号室の問い合わせ導線確認、居住中。旧掲載終了・号室非表示もあるが現行号室明記3媒体あり。実空室・申込電話未確認",
+      "moveInDate": "2027年2月中旬予定",
+      "listingUpdatedAt": "VISION12/21、HOME'S12/24、スモッカ12/24掲載",
+      "phoneCheckRequired": true,
+      "consistency": "現行3媒体で号室・賃料・管理費・面積一致。ペット条件は媒体差",
+      "urlCheck": "2026-12-25T07:05:25+09:00 同一702号室3媒体を直接確認。",
+      "notes": "退去・申込有無、仲介半額の適用条件、保証・清掃費、ペット、角部屋・二面採光、家具実寸を確認"
+    },
+    "initialCosts": {
+      "source": "https://www.vision5.co.jp/ensen_v/station_v210/bknsta_v210095/%E3%82%AC%E3%83%AA%E3%82%B7%E3%82%A2%E5%8D%97%E9%A6%AC%E8%BE%BC/room110194491.html",
+      "firstMonth": 126000,
+      "deposit": 114000,
+      "keyMoney": 114000,
+      "brokerage": 62700,
+      "keyExchange": 41800,
+      "knownSubtotal": 458500,
+      "knownSubtotalNote": "VISION電話問い合わせ仲介0.55ヶ月適用の場合。初回保証料・清掃費等は未確認。月額保険2530円、月額保証1%（総賃料基礎仮定1260円）は初月支払時期未確認のため別。HOME'S条件と混ぜない。",
+      "unknown": [
+        "初回保証料",
+        "清掃費・支払時期",
+        "日割り",
+        "月額付帯費初回支払時期",
+        "短期違約金額",
+        "フリーレント",
+        "その他必須費用"
+      ],
+      "monthlyInsurance": 2530,
+      "monthlyGuarantee": 1260,
+      "monthlyTotalWithExtras": 129790,
+      "annualGuarantee": 10500,
+      "moveBudget": {
+        "moving": 70000,
+        "furniture": 30000,
+        "oldHomeReserve": 50000,
+        "knownPlusBudget": 608500,
+        "notes": "仮予算。未確認契約費用別、仲介割引適用要確認"
+      }
+    },
+    "links": [
+      {
+        "label": "VISION 702号室・12/21更新・電話問い合わせ仲介半額",
+        "url": "https://www.vision5.co.jp/ensen_v/station_v210/bknsta_v210095/%E3%82%AC%E3%83%AA%E3%82%B7%E3%82%A2%E5%8D%97%E9%A6%AC%E8%BE%BC/room110194491.html",
+        "status": "active"
+      },
+      {
+        "label": "HOME'S 702号室・12/24更新",
+        "url": "https://www.homes.co.jp/chintai/b-1499840117867/",
+        "status": "active"
+      },
+      {
+        "label": "スモッカ702号室・12/24掲載",
+        "url": "https://smocca.jp/bukken/detail/z_2_2541add4f96462a81b37efae8dda2afa",
+        "status": "active"
+      }
+    ],
+    "imageUrl": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F149984%2Frent%2F117867%2F11%2F3%2Ffmqp.jpg&height=480&width=640",
+    "floorplanUrl": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F149984%2Frent%2F117867%2F1%2F1%2Fnge1.jpg&height=480&width=640",
+    "media": {
+      "sourceUrl": "https://www.homes.co.jp/chintai/b-1499840117867/",
+      "photos": [
+        {
+          "label": "室内",
+          "url": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F149984%2Frent%2F117867%2F11%2F3%2Ffmqp.jpg&height=480&width=640"
+        },
+        {
+          "label": "室内参考2",
+          "url": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F149984%2Frent%2F117867%2F13%2F10%2Fa73k.jpg&height=480&width=640"
+        },
+        {
+          "label": "室内参考3",
+          "url": "https://image1.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F149984%2Frent%2F117867%2F12%2F4%2Fmpq9.jpg&height=480&width=640"
+        }
+      ],
+      "checkedAt": "2026-12-25T07:05:25+09:00",
+      "linkOnly": true,
+      "note": "702掲載ページの参考写真・図面。実際の撮影住戸・現況は内見確認。外部埋込み許諾未確認のためリンクのみ。"
+    },
+    "firstSeenAt": "2026-12-25T07:05:25+09:00",
+    "lastCheckedAt": "2026-12-25T07:05:25+09:00",
+    "updatedAt": "2026-12-25T07:05:25+09:00"
+  },
+  {
     "id": "cracia-idz-nakamagome-201",
     "name": "クレイシアIDZ中馬込",
     "room": "201号室",
@@ -86,7 +251,7 @@
       "listingUpdatedAt": "HOME'S2社12/24",
       "phoneCheckRequired": true,
       "consistency": "号室確定2社、価格・面積・入居時期一致。徒歩・築月・洋室帖数に差。角部屋はいい部屋ネット同条件掲載でのみ確認",
-      "urlCheck": "2026-12-24T22:05:24+09:00 HOME'Sタウン201（12/24更新）・ハウスコム201およびHOME'Sハウスコム201を再確認。月13.9万、敷礼各1、1月下旬予定。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-25T07:05:25+09:00 HOME'Sタウン・ハウスコム201（12/24更新）で同額・問い合わせ導線を直接再確認。 実空室・申込は電話未確認。",
       "notes": "正式見積、退去日・申込、角部屋・二面採光、家具実寸を要確認"
     },
     "initialCosts": {
@@ -141,7 +306,7 @@
     "imageUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/room/9262/9262087/9262087_3.jpg?v=1754877480",
     "floorplanUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/room/9262/9262087/9262087_1.jpg?v=1754877480",
     "firstSeenAt": "2026-12-23T16:05:23+09:00",
-    "lastCheckedAt": "2026-12-24T22:05:24+09:00",
+    "lastCheckedAt": "2026-12-25T07:05:25+09:00",
     "updatedAt": "2026-12-24T08:58:20+09:00",
     "commuteMinutes": {
       "meguro": 28,
@@ -246,7 +411,7 @@
       "listingUpdatedAt": "R-net12/16、ハウスコム12/23",
       "phoneCheckRequired": true,
       "consistency": "号室・価格・面積・方角一致、入居時期差",
-      "urlCheck": "2026-12-24T22:05:24+09:00 R-net311（12/16）・ハウスコム0311・ピタットハウス311を再確認。月13.5万、敷礼各1、即時／相談の差継続。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-25T07:05:25+09:00 R-net311（12/16更新）・ハウスコム0311（12/24更新）同額、即時／相談差継続。 実空室・申込は電話未確認。",
       "notes": "正式見積、空室、入居日、ペット、寸法を確認"
     },
     "initialCosts": {
@@ -293,7 +458,7 @@
     "imageUrl": "https://cdn.img-asp.jp/bkn/109609499_5_325_325_3.jpg?t=01797827680",
     "floorplanUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/iRoom/15357/15357732/15357732_1.jpg?v=1754877480",
     "firstSeenAt": "2026-12-23T10:05:27+09:00",
-    "lastCheckedAt": "2026-12-24T22:05:24+09:00",
+    "lastCheckedAt": "2026-12-25T07:05:25+09:00",
     "updatedAt": "2026-12-24T10:08:16+09:00",
     "commuteMinutes": {
       "meguro": 32,
@@ -407,7 +572,7 @@
       "listingUpdatedAt": "ファーストレント12/22（12/24 22時表示）、ハウスコム12/23、いい部屋ネット12/20相当、HOME'S同条件12/23（前回確認）",
       "phoneCheckRequired": true,
       "consistency": "現行号室・賃料・面積一致。過去のVision掲載は2027年2月中旬入居と異なるが直接取得不能、現在の条件根拠にはしない",
-      "urlCheck": "2026-12-24T22:05:24+09:00 ファーストレント302（12/24 22時表示）・ハウスコム302・ピタットハウス302を再確認。月12.2万、敷0礼1、空家・即時、仲介無料。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-25T07:05:25+09:00 ハウスコム302（12/24更新）・いい部屋ネット302（12/20相当）同額・即時。ファーストレントは今回取得不能。 実空室・申込は電話未確認。",
       "notes": "仲介無料の適用・別会社記載の付帯費用・火災保険・清掃費・短期違約金・家具実寸を要確認"
     },
     "initialCosts": {
@@ -468,7 +633,7 @@
     "imageUrl": "https://cdn.img-asp.jp/bkn/109973278_5_325_325_3.jpg?t=01797827673",
     "floorplanUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/iRoom/15571/15571251/15571251_1.jpg?v=1754877480",
     "firstSeenAt": "2026-12-23T07:05:22+09:00",
-    "lastCheckedAt": "2026-12-24T22:05:24+09:00",
+    "lastCheckedAt": "2026-12-25T07:05:25+09:00",
     "updatedAt": "2026-12-24T10:08:16+09:00",
     "commuteMinutes": {
       "meguro": 20,
@@ -584,7 +749,7 @@
       "listingUpdatedAt": "HOME'S恵比寿12/24、SUUMO12/23",
       "phoneCheckRequired": true,
       "consistency": "HOME'Sタウン旧掲載終了、恵比寿HOME'S12/24・SUUMO12/23現行掲載と公式201を確認。",
-      "urlCheck": "2026-12-24T22:05:24+09:00 HOME'S恵比寿201（12/24、空家即時）・SUUMO同階同面積（12/23）を再確認。月15万、敷礼各1。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-25T07:05:25+09:00 HOME'S恵比寿201（12/24更新）・恵比寿不動産201を直接再確認、同額・即時表示。SUUMOは今回取得不能。 実空室・申込は電話未確認。",
       "notes": "申込・正式費用・角部屋・二面採光・無料ネット・24時間ゴミ出し・寸法要確認"
     },
     "initialCosts": {
@@ -647,7 +812,7 @@
     "imageUrl": "https://img01.suumo.com/front/gazo/fr/bukken/305/100542129305/100542129305_ro.jpg",
     "floorplanUrl": "https://img01.suumo.com/front/gazo/fr/bukken/305/100542129305/100542129305_co.jpg",
     "firstSeenAt": "2026-12-22T16:05:23+09:00",
-    "lastCheckedAt": "2026-12-24T22:05:24+09:00",
+    "lastCheckedAt": "2026-12-25T07:05:25+09:00",
     "updatedAt": "2026-12-24T10:08:16+09:00",
     "commuteMinutes": {
       "meguro": 25,
@@ -753,7 +918,7 @@
       "listingUpdatedAt": "ハウスコム12/23、ゼロヘヤ直接再確認、HOME'S12/24、いい部屋ネット12/21相当",
       "phoneCheckRequired": true,
       "consistency": "号室・賃料・面積一致、入居時期・向き・築月に媒体差。仲介料も媒体差",
-      "urlCheck": "2026-12-24T22:05:24+09:00 ハウスコム0210・ゼロヘヤ210・HOME'S210を再確認。月13.5万、敷礼各1、即時／相談の差継続。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-25T07:05:25+09:00 ハウスコム0210（12/24更新）・HOME'S210・ゼロヘヤ210同額、相談／即時差継続。 実空室・申込は電話未確認。",
       "notes": "申込有無・退去予定・方角・正式入居日・清掃費支払時期・鍵代・保険・家具実寸を確認"
     },
     "initialCosts": {
@@ -810,7 +975,7 @@
     "imageUrl": "https://www.r-core.co.jp/upload/image_thumbs/article_38865_1651282860_pnfz1pzC.jpg",
     "floorplanUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/iRoom/15550/15550857/15550857_1.jpg?v=1754877480",
     "firstSeenAt": "2026-12-22T10:05:24+09:00",
-    "lastCheckedAt": "2026-12-24T22:05:24+09:00",
+    "lastCheckedAt": "2026-12-25T07:05:25+09:00",
     "updatedAt": "2026-12-24T08:58:20+09:00",
     "commuteMinutes": {
       "meguro": 30,
@@ -835,7 +1000,7 @@
         }
       ],
       "note": "室内は掲載元の参考写真です。向きや配置は間取り図で確認してください。",
-      "checkedAt": "2026-12-24T22:05:24+09:00"
+      "checkedAt": "2026-12-25T07:05:25+09:00"
     }
   },
   {
@@ -921,7 +1086,7 @@
       "listingUpdatedAt": "SUUMO12/23、ゼロヘヤ直接再確認",
       "phoneCheckRequired": true,
       "consistency": "ハウスコム号室・価格非表示、SUUMO205号室とゼロヘヤは有効",
-      "urlCheck": "2026-12-24T22:05:24+09:00 ゼロヘヤ205・SUUMO205（12/23）・東京賃貸ラボ205を再確認。月14.5万、敷礼0、即時。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-25T07:05:25+09:00 ゼロヘヤ205と東京賃貸ラボ205を直接再確認、同額・敷礼ゼロ・即時。SUUMOは今回取得不能。 実空室・申込は電話未確認。",
       "notes": "契約時費用、清掃費支払時期、短期違約金、鍵代、保証料、ペット、家具寸法を確認"
     },
     "initialCosts": {
@@ -971,7 +1136,7 @@
     "imageUrl": "https://www.r-core.co.jp/upload/image_thumbs/article_56472_1770613589_x5CN2Ab0.jpg",
     "floorplanUrl": "https://lorehbprkszqgmhafhyk.supabase.co/storage/v1/object/public/property-images/9831862/1.jpg",
     "firstSeenAt": "2026-12-21T22:05:23+09:00",
-    "lastCheckedAt": "2026-12-24T22:05:24+09:00",
+    "lastCheckedAt": "2026-12-25T07:05:25+09:00",
     "updatedAt": "2026-12-24T13:05:22+09:00",
     "commuteMinutes": {
       "meguro": 20,
@@ -995,7 +1160,7 @@
           "url": "https://www.r-core.co.jp/upload/image_thumbs/article_56472_1770613584_FrP2glSm.jpg"
         }
       ],
-      "checkedAt": "2026-12-24T22:05:24+09:00",
+      "checkedAt": "2026-12-25T07:05:25+09:00",
       "note": "ゼロヘヤ205掲載の参考写真に差替え。間取りは東京賃貸ラボ205の図面（方角・築年に媒体差）。旧ハウスコムは号室非表示・画像取得不能。 図面は縦長の続き間。"
     }
   },
@@ -1096,7 +1261,7 @@
       "listingUpdatedAt": "三井12/24、ハウスコム12/23、Woman.CHINTAI12/19、HOME'S12/24",
       "phoneCheckRequired": true,
       "consistency": "三井・ハウスコム503、Woman.CHINTAI同条件は賃料13.5万円・礼0。ハウスコム即入居、HOME'S同階同面積12/24は13.6万円・居住中・相談。実空室・正式条件は要確認。",
-      "urlCheck": "2026-12-24T22:05:24+09:00 三井503・ハウスコム503・Woman.CHINTAI同条件・HOME'S同階同面積を再確認。月14.5万、敷1礼0。別媒体の価格・入居時期差継続。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-25T07:05:25+09:00 三井503・ハウスコム503（12/24更新）とHOME'S・Woman.CHINTAI同条件を再確認、媒体間の価格・入居時期差継続。 実空室・申込は電話未確認。",
       "notes": "申込有無・正式入居時期・ペット条件・初期費用・家具実寸を要確認。"
     },
     "links": [
@@ -1125,7 +1290,7 @@
     "imageUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/iRoom/15386/15386963/15386963_10.jpg?v=1754877480",
     "floorplanUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/iRoom/15386/15386963/15386963_1.jpg?v=1754877480",
     "firstSeenAt": "2026-09-11T06:53:14+09:00",
-    "lastCheckedAt": "2026-12-24T22:05:24+09:00",
+    "lastCheckedAt": "2026-12-25T07:05:25+09:00",
     "updatedAt": "2026-12-24T13:05:22+09:00",
     "initialCosts": {
       "source": "https://www.mitsui-chintai.co.jp/rf/tatemono/10177/503",
@@ -1167,7 +1332,7 @@
           "url": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/iRoom/15386/15386963/15386963_7.jpg?v=1754877480"
         }
       ],
-      "checkedAt": "2026-12-24T22:05:24+09:00",
+      "checkedAt": "2026-12-25T07:05:25+09:00",
       "note": "ハウスコム503号室（12/23更新）の掲載参考写真。図面は洋室1.9帖・別階部分図2.0帖を併記。旧SUUMO画像は取得不能のため差替え。現況は内見確認。"
     }
   },
@@ -1261,7 +1426,7 @@
       "listingUpdatedAt": "三井12/24、HOME'S12/24、東京賃貸ラボ12/11",
       "phoneCheckRequired": true,
       "consistency": "三井・CHINTAI・HOME'Sで現行賃料一致。HOME'Sの一部にペット相談非該当表示、三井・CHINTAIは相談可。正式条件要確認。",
-      "urlCheck": "2026-12-24T22:05:24+09:00 三井802・HOME'S802・東京賃貸ラボ802を再確認。月14.6万、敷1礼0。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-25T07:05:25+09:00 三井802・東京賃貸ラボ802・HOME'S802を直接再確認、同額・礼金ゼロ。 実空室・申込は電話未確認。",
       "notes": "申込有無・正式入居時期・ペット条件・初期費用・家具実寸を要確認。"
     },
     "links": [
@@ -1291,7 +1456,7 @@
     "imageUrl": "https://lorehbprkszqgmhafhyk.supabase.co/storage/v1/object/public/property-images/itandi-30253572/2.jpg",
     "floorplanUrl": "https://lorehbprkszqgmhafhyk.supabase.co/storage/v1/object/public/property-images/itandi-30253572/1.jpg",
     "firstSeenAt": "2026-09-11T06:53:14+09:00",
-    "lastCheckedAt": "2026-12-24T22:05:24+09:00",
+    "lastCheckedAt": "2026-12-25T07:05:25+09:00",
     "updatedAt": "2026-12-24T13:05:22+09:00",
     "priceAlternatives": [],
     "initialCosts": {
@@ -1335,7 +1500,7 @@
           "label": "キッチン"
         }
       ],
-      "checkedAt": "2026-12-24T22:05:24+09:00"
+      "checkedAt": "2026-12-25T07:05:25+09:00"
     }
   }
 ]
