@@ -72,12 +72,65 @@ function costDetails(p){
  return `<details><summary>費用の内訳・未確認事項</summary>${v.changed?"<p>編集前の参考額です。契約費の再見積もりが必要です。</p>":""}<dl class="fees">${list||"<p>内訳は未確認です。</p>"}</dl><p>${escapeHtml(c.knownSubtotalNote||"")}</p><p>未確認項目　${missing(Array.isArray(c.unknown)?c.unknown.join("、"):c.unknown)}</p><p>${escapeHtml(c.moveBudget?.notes||"")}</p></details>`;
 }
 function compact(n){return Number.isFinite(n)?(n/10000).toFixed(2).replace(/\.?0+$/,"")+"万":"—"}
+// The public list only links to the original files. Previews are a per-browser preference.
+const previewToggle = document.querySelector("#preview-rooms");
+const previewKey = "rental-watch.room-preview.v1";
+try { previewToggle.checked = localStorage.getItem(previewKey) === "on"; } catch {}
+previewToggle.addEventListener("change", () => {
+  try { localStorage.setItem(previewKey, previewToggle.checked ? "on" : "off"); } catch {}
+  showSnapshot(properties.filter(p=>!p.id.startsWith("example-")),updates);
+});
+
+function roomMedia(p, compactView=false) {
+  const meta=p.media||{};
+  const source=safeUrl(meta.sourceUrl)||safeUrl(p.links?.[0]?.url);
+  if(!source) return "";
+  const planSource=safeUrl(meta.planSourceUrl)||source;
+  const items=[], seen=new Set();
+  function add(url,label,origin) {
+    url=safeUrl(url);
+    if(!url || seen.has(url))return;
+    seen.add(url);
+    items.push({url,label,origin});
+  }
+  add(p.floorplanUrl,"間取り図",planSource);
+  if(Array.isArray(meta.photos)){
+    for(const item of meta.photos) add(item?.url,item?.label||"室内",source);
+  }
+  add(p.imageUrl,"室内",source);
+  const external='target="_blank" rel="noopener noreferrer nofollow"';
+  if(!items.length) return compactView?"":`<div class="media-links"><a href="${escapeHtml(source)}" ${external}>掲載元で写真・間取りを確認 ↗</a></div>`;
+  const title=escapeHtml([p.name,p.room].filter(Boolean).join(" "));
+  const preview=previewToggle.checked && meta.linkOnly!==true;
+  const selected=compactView?items.slice(0,2):items;
+  const cards=selected.map(({url,label,origin})=>{
+    const caption=escapeHtml(label);
+    const img=preview?`<img src="${escapeHtml(url)}" alt="${title}の${caption}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`:"";
+    return `<a class="media-item" href="${escapeHtml(url)}" data-origin="${escapeHtml(origin)}" ${external} aria-label="${title}の${caption}を開く">${img}<span>${caption} ↗</span></a>`;
+  }).join("");
+  const cite=(url,name)=>`<a ${external} href="${escapeHtml(url)}">${name}${escapeHtml(new URL(url).hostname.replace(/^www\./,""))} ↗</a>`;
+  const credits=planSource!==source?cite(planSource,"図 " )+"　"+cite(source,"写真 "):cite(source,"掲載元 ");
+  return `<div class="room-media ${compactView?"brief":""}"><div class="media-links ${preview?"previews":""}" aria-label="${title}の写真と間取り">${cards}</div>
+    ${compactView&&!preview?"":`<div class="credits">${credits}</div>`}
+    ${!compactView&&meta.note?`<p class="media-note">${escapeHtml(meta.note)}</p>`:""}</div>`;
+}
+document.addEventListener("error",event=>{
+  const img=event.target;
+  if(!img.matches?.(".media-item img"))return;
+  const link=img.parentElement;
+  link.href=link.dataset.origin;
+  link.classList.add("missing-image");
+  link.setAttribute("aria-label",img.alt+"を掲載元で確認");
+  link.querySelector("span").textContent=link.textContent.trim().replace(" ↗","")+"を掲載元で確認 ↗";
+  img.remove();
+},true);
+
 function comparison(items) {
  return items.map(({p,r})=>{
  const v=costs(p),dep=fee(p,"deposit"),key=fee(p,"keyMoney");
- return `<a class="listing" href="#property-${escapeHtml(p.id)}"><div class="unit"><b>${escapeHtml(p.name)} ${escapeHtml(p.room||"")}</b><small>${missing(p.stations?.[0]?.name)}　${missing(p.layout?.split(/[（( ]/)[0])} · ${missing(p.area)}㎡${r.unknown.length?"　要確認":""}</small></div><div class="price"><small>月額</small>${p.totalMonthlyCost!=null?compact(p.totalMonthlyCost)+"円":"未確認"}</div>
+ return `<div class="listing-wrap"><a class="listing" href="#property-${escapeHtml(p.id)}"><div class="unit"><b>${escapeHtml(p.name)} ${escapeHtml(p.room||"")}</b><small>${missing(p.stations?.[0]?.name)}　${missing(p.layout?.split(/[（( ]/)[0])} · ${missing(p.area)}㎡${r.unknown.length?"　要確認":""}</small></div><div class="price"><small>月額</small>${p.totalMonthlyCost!=null?compact(p.totalMonthlyCost)+"円":"未確認"}</div>
  <div class="route">${Object.entries(stops).map(([k,l])=>`<div><small>${l}</small>${timeText(p,k)}</div>`).join("")}</div>
- <div class="expense"><div><small>敷金 / 礼金</small>${compact(dep)} / ${compact(key)}</div><div><small>契約費・判明分</small>${money(v.subtotal)}</div><div><small>引越し込み目安</small>${money(v.move)}</div></div></a>`;
+ <div class="expense"><div><small>敷金 / 礼金</small>${compact(dep)} / ${compact(key)}</div><div><small>契約費・判明分</small>${money(v.subtotal)}</div><div><small>引越し込み目安</small>${money(v.move)}</div></div></a>${roomMedia(p,true)}</div>`;
  }).join("");
 }
 
@@ -91,7 +144,7 @@ function propertyCard(p) {
   const title = `${escapeHtml(p.name)}${p.room ? ` <span>${escapeHtml(p.room)}</span>` : ""}`;
   return `<article class="property-card" id="property-${escapeHtml(p.id)}">
     <div class="card-header"><div class="badges">${historical ? `<span class="badge status-check">旧情報・要再確認</span><span class="badge">旧${(rankMeta[p.rank] || ["評価なし"])[0]}</span>` : `${badge(rankMeta, p.rank)} ${badge(statusMeta, p.status)}`}</div><p class="checked">最終確認 ${displayDate(p.lastCheckedAt)}</p></div>
-    <h3>${title}</h3><p class="summary">${historical ? "以下は最終確認日時点の記録です。現在の募集状況・価格・今回条件への適合は未確認。<br>" : ""}${escapeHtml(p.summary)}</p>
+    <h3>${title}</h3>${roomMedia(p)}<p class="summary">${historical ? "以下は最終確認日時点の記録です。現在の募集状況・価格・今回条件への適合は未確認。<br>" : ""}${escapeHtml(p.summary)}</p>
     <dl class="key-facts"><div><dt>家賃＋管理費</dt><dd>${money(p.totalMonthlyCost)}</dd></div><div><dt>間取り・面積</dt><dd>${missing(p.layout)} / ${missing(p.area)}㎡</dd></div><div><dt>階数</dt><dd>${p.floor ? `${p.floor}階${p.totalFloors ? ` / ${p.totalFloors}階建` : ""}` : "未確認"}</dd></div><div><dt>最寄り駅</dt><dd>${stations}</dd></div></dl>
     <dl class="key-facts"><div><dt>敷金</dt><dd>${money(fee(p,"deposit"))}</dd></div><div><dt>礼金</dt><dd>${money(fee(p,"keyMoney"))}</dd></div><div><dt>契約費・判明分</dt><dd>${money(costs(p).subtotal)}</dd></div><div><dt>引越し込み目安</dt><dd>${money(costs(p).move)}</dd></div></dl>
     <div class="direct">${(p.links||[]).filter(l=>safeUrl(l.url)).slice(0,1).map(l=>`<a target="_blank" rel="noopener noreferrer" href="${escapeHtml(l.url)}">募集ページを開く ↗</a>`).join("")}</div>

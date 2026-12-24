@@ -90,3 +90,34 @@ input,select,textarea,#sort{font-size:16px}
 #sync-now{font-size:13px;padding:7px 12px;border-radius:8px;color:var(--mint)}
 #sync-now:disabled{opacity:.55;cursor:progress}
 @media(max-width:700px){.sync-tools{justify-content:space-between;width:100%}.sync-line{gap:5px}}
+
+/* Unit media */
+.preview-choice{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin:0 0 14px;font-size:13px}
+.preview-choice label{display:flex;align-items:center;gap:8px;cursor:pointer;color:var(--mint);font-weight:650}
+.preview-choice input{width:19px;height:19px;accent-color:var(--mint);margin:0}
+.preview-choice small,.credits,.media-note{font-size:12px;color:var(--muted)}
+.listing-wrap{min-width:0;align-self:start;background:#192522;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.listing-wrap .listing{border:0;border-radius:0}
+.listing-wrap:focus-within,.listing-wrap:hover{border-color:var(--mint)}
+.room-media{margin:14px 0;min-width:0}
+.room-media.brief{padding:0 16px 12px;margin:0}
+.media-links{display:flex;gap:8px;flex-wrap:wrap}
+.media-item{display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;min-height:42px;background:#253c34;border:1px solid #426052;border-radius:9px;color:#b4f1d5;font-size:13px;text-decoration:none;font-weight:600;padding:8px 14px}
+.media-item:hover,.media-item:focus-visible{border-color:#c4f9dc;color:white}
+.previews{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#6a9584 transparent}
+.previews .media-item{background:#111c19;padding:0;flex:1 0 22%;height:clamp(150px,19vw,236px);scroll-snap-align:start}
+.previews .media-item img{display:block;width:100%;height:100%;object-fit:contain}
+.brief .previews .media-item{height:160px}
+.previews .media-item span{position:absolute;bottom:6px;left:6px;color:white;background:#10231dea;padding:4px 9px;font-size:12px;border-radius:6px}
+.previews .missing-image span{position:static;white-space:normal}
+.credits,.media-note{margin:6px 0 0}
+.credits a{color:#a8c8bb}
+@media(max-width:700px){
+ .room-media.brief{padding:0 12px 12px}
+ .brief .media-item{flex:1}
+ .previews .media-item{flex:0 0 82%;height:232px}
+ .brief .previews .media-item{flex:1 0 45%;height:150px}
+ .media-links:not(.previews) .media-item{flex:1 1 42%}
+}
+.property-card,.candidate,.room-media,.media-links{min-width:0;max-width:100%}
+.previews .media-item img{min-width:0}

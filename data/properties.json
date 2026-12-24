@@ -138,15 +138,33 @@
         "status": "active"
       }
     ],
-    "imageUrl": null,
-    "floorplanUrl": null,
+    "imageUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/room/9262/9262087/9262087_3.jpg?v=1754877480",
+    "floorplanUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/room/9262/9262087/9262087_1.jpg?v=1754877480",
     "firstSeenAt": "2026-12-23T16:05:23+09:00",
     "lastCheckedAt": "2026-12-24T07:15:52+09:00",
-    "updatedAt": "2026-12-23T16:05:23+09:00",
+    "updatedAt": "2026-12-24T08:58:20+09:00",
     "commuteMinutes": {
       "meguro": 28,
       "shinagawa": 31,
       "nihonbashi": 39
+    },
+    "media": {
+      "sourceUrl": "https://www.housecom.jp/room_6151730/",
+      "photos": [
+        {
+          "url": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/room/9262/9262087/9262087_3.jpg?v=1754877480",
+          "label": "リビング"
+        },
+        {
+          "url": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/room/9262/9262087/9262087_9.jpg?v=1754877480",
+          "label": "寝室"
+        },
+        {
+          "url": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/room/9262/9262087/9262087_4.jpg?v=1754877480",
+          "label": "キッチン"
+        }
+      ],
+      "checkedAt": "2026-12-24T08:58:20+09:00"
     }
   },
   {
@@ -272,15 +290,35 @@
         "status": "active"
       }
     ],
-    "imageUrl": null,
-    "floorplanUrl": null,
+    "imageUrl": "https://cdn.img-asp.jp/bkn/109609499_5_325_325_3.jpg?t=01797827680",
+    "floorplanUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/iRoom/15357/15357732/15357732_1.jpg?v=1754877480",
     "firstSeenAt": "2026-12-23T10:05:27+09:00",
     "lastCheckedAt": "2026-12-24T07:15:52+09:00",
-    "updatedAt": "2026-12-23T10:05:27+09:00",
+    "updatedAt": "2026-12-24T08:58:20+09:00",
     "commuteMinutes": {
       "meguro": 32,
       "shinagawa": 34,
       "nihonbashi": 35
+    },
+    "media": {
+      "sourceUrl": "https://www.ph-nakanobu.jp/tou_detail/%E3%82%A2%E3%82%B8%E3%83%BC%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%88%E8%A5%BF%E9%A6%AC%E8%BE%BC%E2%85%A1/room109609499.html",
+      "planSourceUrl": "https://www.housecom.jp/room_5547250/",
+      "photos": [
+        {
+          "url": "https://cdn.img-asp.jp/bkn/109609499_5_325_325_3.jpg?t=01797827680",
+          "label": "リビング"
+        },
+        {
+          "url": "https://cdn.img-asp.jp/bkn/109609499_8_325_325_3.jpg?t=01797827680",
+          "label": "寝室"
+        },
+        {
+          "url": "https://cdn.img-asp.jp/bkn/109609499_3_325_325_3.jpg?t=01797827680",
+          "label": "キッチン"
+        }
+      ],
+      "note": "掲載元で洋室の帖数に差があります。内見時に実寸を確認してください。",
+      "checkedAt": "2026-12-24T08:58:20+09:00"
     }
   },
   {
@@ -427,15 +465,34 @@
         "status": "active"
       }
     ],
-    "imageUrl": null,
-    "floorplanUrl": null,
+    "imageUrl": "https://cdn.img-asp.jp/bkn/109973278_5_325_325_3.jpg?t=01797827673",
+    "floorplanUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/iRoom/15571/15571251/15571251_1.jpg?v=1754877480",
     "firstSeenAt": "2026-12-23T07:05:22+09:00",
     "lastCheckedAt": "2026-12-24T07:15:52+09:00",
-    "updatedAt": "2026-12-23T07:05:22+09:00",
+    "updatedAt": "2026-12-24T08:58:20+09:00",
     "commuteMinutes": {
       "meguro": 20,
       "shinagawa": 26,
       "nihonbashi": 31
+    },
+    "media": {
+      "sourceUrl": "https://www.ph-nakanobu.jp/tou_detail/%EF%BC%AD%E3%83%AC%E3%82%B8%E3%83%87%E3%83%B3%E3%82%B9/room109973278.html",
+      "planSourceUrl": "https://www.housecom.jp/room_6115300/",
+      "photos": [
+        {
+          "url": "https://cdn.img-asp.jp/bkn/109973278_5_325_325_3.jpg?t=01797827673",
+          "label": "リビング"
+        },
+        {
+          "url": "https://cdn.img-asp.jp/bkn/109973278_4_325_325_3.jpg?t=01797827673",
+          "label": "寝室"
+        },
+        {
+          "url": "https://cdn.img-asp.jp/bkn/109973278_3_325_325_3.jpg?t=01797827673",
+          "label": "キッチン"
+        }
+      ],
+      "checkedAt": "2026-12-24T08:58:20+09:00"
     }
   },
   {
@@ -587,15 +644,33 @@
         "note": "12/23 個別掲載終了。別の現行同号室ページは有効。"
       }
     ],
-    "imageUrl": null,
-    "floorplanUrl": null,
+    "imageUrl": "https://img01.suumo.com/front/gazo/fr/bukken/305/100542129305/100542129305_ro.jpg",
+    "floorplanUrl": "https://img01.suumo.com/front/gazo/fr/bukken/305/100542129305/100542129305_co.jpg",
     "firstSeenAt": "2026-12-22T16:05:23+09:00",
     "lastCheckedAt": "2026-12-24T07:15:52+09:00",
-    "updatedAt": "2026-12-23T22:05:23+09:00",
+    "updatedAt": "2026-12-24T08:58:20+09:00",
     "commuteMinutes": {
       "meguro": 25,
       "shinagawa": 27,
       "nihonbashi": 35
+    },
+    "media": {
+      "sourceUrl": "https://suumo.jp/chintai/bc_100542129305/",
+      "photos": [
+        {
+          "url": "https://img01.suumo.com/front/gazo/fr/bukken/305/100542129305/100542129305_ro.jpg",
+          "label": "リビング"
+        },
+        {
+          "url": "https://img01.suumo.com/front/gazo/fr/bukken/305/100542129305/100542129305_1o.jpg",
+          "label": "室内"
+        },
+        {
+          "url": "https://img01.suumo.com/front/gazo/fr/bukken/305/100542129305/100542129305_2o.jpg",
+          "label": "キッチン"
+        }
+      ],
+      "checkedAt": "2026-12-24T08:58:20+09:00"
     }
   },
   {
@@ -731,15 +806,35 @@
         "status": "active"
       }
     ],
-    "imageUrl": null,
-    "floorplanUrl": null,
+    "imageUrl": "https://www.r-core.co.jp/upload/image_thumbs/article_38865_1651282860_pnfz1pzC.jpg",
+    "floorplanUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/iRoom/15550/15550857/15550857_1.jpg?v=1754877480",
     "firstSeenAt": "2026-12-22T10:05:24+09:00",
     "lastCheckedAt": "2026-12-24T07:15:52+09:00",
-    "updatedAt": "2026-12-24T07:15:52+09:00",
+    "updatedAt": "2026-12-24T08:58:20+09:00",
     "commuteMinutes": {
       "meguro": 30,
       "shinagawa": 33,
       "nihonbashi": 35
+    },
+    "media": {
+      "sourceUrl": "https://www.r-core.co.jp/rent/38865/26171062/",
+      "planSourceUrl": "https://www.housecom.jp/room_6101091/",
+      "photos": [
+        {
+          "url": "https://www.r-core.co.jp/upload/image_thumbs/article_38865_1651282860_pnfz1pzC.jpg",
+          "label": "リビング"
+        },
+        {
+          "url": "https://www.r-core.co.jp/upload/image_thumbs/article_38865_1651282860_9ELUNws3.jpg",
+          "label": "洋室"
+        },
+        {
+          "url": "https://www.r-core.co.jp/upload/image_thumbs/article_38865_1651282861_scVitvyy.jpg",
+          "label": "キッチン"
+        }
+      ],
+      "note": "室内は掲載元の参考写真です。向きや配置は間取り図で確認してください。",
+      "checkedAt": "2026-12-24T08:58:20+09:00"
     }
   },
   {
@@ -872,15 +967,34 @@
         "note": "12/23 号室・価格非表示。同一205のSUUMO12/22とゼロヘヤは現行。"
       }
     ],
-    "imageUrl": null,
-    "floorplanUrl": null,
+    "imageUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/room/15520/15520864/15520864_3.jpg?v=1754877480",
+    "floorplanUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/room/15520/15520864/15520864_1.jpg?v=1754877480",
     "firstSeenAt": "2026-12-21T22:05:23+09:00",
     "lastCheckedAt": "2026-12-24T07:15:52+09:00",
-    "updatedAt": "2026-12-23T22:05:23+09:00",
+    "updatedAt": "2026-12-24T08:58:20+09:00",
     "commuteMinutes": {
       "meguro": 20,
       "shinagawa": 28,
       "nihonbashi": 31
+    },
+    "media": {
+      "sourceUrl": "https://www.housecom.jp/room_5978500/",
+      "photos": [
+        {
+          "url": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/room/15520/15520864/15520864_3.jpg?v=1754877480",
+          "label": "リビング"
+        },
+        {
+          "url": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/room/15520/15520864/15520864_11.jpg?v=1754877480",
+          "label": "室内"
+        },
+        {
+          "url": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/room/15520/15520864/15520864_4.jpg?v=1754877480",
+          "label": "キッチン"
+        }
+      ],
+      "note": "ハウスコムの掲載画像です。募集状況はゼロヘヤでもご確認ください。",
+      "checkedAt": "2026-12-24T08:58:20+09:00"
     }
   },
   {
@@ -1001,11 +1115,11 @@
         "status": "active"
       }
     ],
-    "imageUrl": null,
-    "floorplanUrl": null,
+    "imageUrl": "https://img01.suumo.com/front/gazo/fr/bukken/526/100535534526/100535534526_ro.jpg",
+    "floorplanUrl": "https://img01.suumo.com/front/gazo/fr/bukken/526/100535534526/100535534526_co.jpg",
     "firstSeenAt": "2026-09-11T06:53:14+09:00",
     "lastCheckedAt": "2026-12-24T07:15:52+09:00",
-    "updatedAt": "2026-12-24T07:15:52+09:00",
+    "updatedAt": "2026-12-24T08:58:20+09:00",
     "initialCosts": {
       "source": "https://www.mitsui-chintai.co.jp/rf/tatemono/10177/503",
       "firstMonth": 145000,
@@ -1029,6 +1143,24 @@
       "meguro": 43,
       "shinagawa": 37,
       "nihonbashi": 27
+    },
+    "media": {
+      "sourceUrl": "https://suumo.jp/chintai/bc_100535534526/",
+      "photos": [
+        {
+          "url": "https://img01.suumo.com/front/gazo/fr/bukken/526/100535534526/100535534526_ro.jpg",
+          "label": "リビング"
+        },
+        {
+          "url": "https://img01.suumo.com/front/gazo/fr/bukken/526/100535534526/100535534526_2o.jpg",
+          "label": "浴室"
+        },
+        {
+          "url": "https://img01.suumo.com/front/gazo/fr/bukken/526/100535534526/100535534526_1o.jpg",
+          "label": "キッチン"
+        }
+      ],
+      "checkedAt": "2026-12-24T08:58:20+09:00"
     }
   },
   {
@@ -1142,11 +1274,11 @@
         "status": "active"
       }
     ],
-    "imageUrl": null,
-    "floorplanUrl": null,
+    "imageUrl": "https://lorehbprkszqgmhafhyk.supabase.co/storage/v1/object/public/property-images/itandi-30253572/2.jpg",
+    "floorplanUrl": "https://lorehbprkszqgmhafhyk.supabase.co/storage/v1/object/public/property-images/itandi-30253572/1.jpg",
     "firstSeenAt": "2026-09-11T06:53:14+09:00",
     "lastCheckedAt": "2026-12-24T07:15:52+09:00",
-    "updatedAt": "2026-12-23T22:05:23+09:00",
+    "updatedAt": "2026-12-24T08:58:20+09:00",
     "priceAlternatives": [],
     "initialCosts": {
       "source": "https://www.mitsui-chintai.co.jp/rf/tatemono/10177/802",
@@ -1171,6 +1303,24 @@
       "meguro": 43,
       "shinagawa": 37,
       "nihonbashi": 27
+    },
+    "media": {
+      "sourceUrl": "https://chintai-lab.jp/tokyo/properties/itandi-30253572/",
+      "photos": [
+        {
+          "url": "https://lorehbprkszqgmhafhyk.supabase.co/storage/v1/object/public/property-images/itandi-30253572/2.jpg",
+          "label": "洋室"
+        },
+        {
+          "url": "https://lorehbprkszqgmhafhyk.supabase.co/storage/v1/object/public/property-images/itandi-30253572/3.jpg",
+          "label": "玄関から室内"
+        },
+        {
+          "url": "https://lorehbprkszqgmhafhyk.supabase.co/storage/v1/object/public/property-images/itandi-30253572/4.jpg",
+          "label": "キッチン"
+        }
+      ],
+      "checkedAt": "2026-12-24T08:58:20+09:00"
     }
   }
 ]

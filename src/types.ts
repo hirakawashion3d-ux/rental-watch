@@ -12,6 +12,8 @@ export interface Property {
   layoutReview?: { noJapaneseRoomEvidence?: string; bedPosition?: string; deskPosition?: string; diningPosition?: string; circulation?: string; bedSeparated?: boolean; narrowRailroadLayout?: boolean; furnitureFlexibility?: string; coupleLiving?: string; notes?: string[] };
   buildingReview?: { ageEvaluation?: string; renovation?: string; plumbing?: string; commonArea?: string; seismic?: string; soundproofing?: string; firstFloorRisk?: string; flooding?: string; sunlight?: string; humidity?: string; outsideView?: string; garbageDistance?: string };
   availability?: { occupancyStatus?: string; moveInDate?: string; listingUpdatedAt?: string; phoneCheckRequired?: boolean; consistency?: string; urlCheck?: string; notes?: string };
+  imageUrl?: string | null; floorplanUrl?: string | null;
+  media?: { sourceUrl: string; planSourceUrl?: string; photos: {url:string; label:string}[]; checkedAt?:string; note?:string; linkOnly?:boolean };
   links: PropertyLink[]; firstSeenAt: string; lastCheckedAt: string; updatedAt: string;
 }
-export interface PropertyUpdate { id: string; propertyId: string; timestamp: string; type: "new" | "relisted" | "price_drop" | "vacancy" | "rank_change" | "status_change" | "ended" | "correction" | "condition_change"; title: string; description: string; previousValue?: string; newValue?: string; links?: PropertyLink[]; }
+export interface PropertyUpdate { id: string; propertyId: string; timestamp: string; type: "media" | "recheck" | "new" | "relisted" | "price_drop" | "vacancy" | "rank_change" | "status_change" | "ended" | "correction" | "condition_change"; title: string; description: string; previousValue?: string; newValue?: string; links?: PropertyLink[]; }
