@@ -1,19 +1,59 @@
 [
   {
+    "id": "recheck-2026-12-24",
+    "propertyId": "system-current-list",
+    "timestamp": "2026-12-24T10:08:16+09:00",
+    "type": "recheck",
+    "title": "現行8住戸の募集・写真再確認",
+    "description": "12/24 10:08 JST、既存8住戸の現行個別ページを直接再確認。賃料・敷礼・入居状況の有効な新規変化なし。画像7住戸で直接確認、503の旧画像は取得不能のため前回日時を保持。205画像を差替え、Mレジデンス・アリウェイの間取り評価補足。新規候補は予算超過・構造・二人入居根拠不足・旧掲載のため採用なし。実空室・申込は電話未確認。前回の公開側JSONはWeb取得不能（HTTP status不明）。"
+  },
+  {
+    "id": "u-20261224-1008-asyl-court-nishimagome-ii-311-media",
+    "propertyId": "asyl-court-nishimagome-ii-311",
+    "timestamp": "2026-12-24T10:08:16+09:00",
+    "type": "media",
+    "title": "アジールコート西馬込Ⅱ311の参考写真注意",
+    "description": "掲載元で洋室の帖数に差があります。写真は暗色床ですがR-netには奇数階は白色との建物備考があり、同一住戸の現況写真か要確認。"
+  },
+  {
+    "id": "u-20261224-1008-m-residence-magome-302-correction",
+    "propertyId": "m-residence-magome-302",
+    "timestamp": "2026-12-24T10:08:16+09:00",
+    "type": "correction",
+    "title": "Mレジデンス302の間取り評価を補足",
+    "description": "同号室図面を直接確認。洋室4.3帖・DK5.9帖で縦長、家具配置と動線を再評価。家賃等の変更なし。"
+  },
+  {
+    "id": "u-20261224-1008-alleyway-togoshi-201-correction",
+    "propertyId": "alleyway-togoshi-201",
+    "timestamp": "2026-12-24T10:08:16+09:00",
+    "type": "correction",
+    "title": "アリウェイ戸越201の変形間取りを再評価",
+    "description": "SUUMOの現行同階同面積の間取り画像を直接確認。曲面と斜壁があり、寝室分離・机設置は要内見確認。広さのみで高評価しない。募集条件は同じ。"
+  },
+  {
+    "id": "u-20261224-1008-maison-de-grace-magome-205-media",
+    "propertyId": "maison-de-grace-magome-205",
+    "timestamp": "2026-12-24T10:08:16+09:00",
+    "type": "media",
+    "title": "メゾン・ド・グラース馬込205の画像出典を変更",
+    "description": "ゼロヘヤ205掲載の参考写真に差替え。間取りは東京賃貸ラボ205の図面（方角・築年に媒体差）。旧ハウスコムは号室非表示・画像取得不能。"
+  },
+  {
+    "id": "u-20261224-1008-urbanex-fukagawa-sumiyoshi-iii-503-media",
+    "propertyId": "urbanex-fukagawa-sumiyoshi-iii-503",
+    "timestamp": "2026-12-24T10:08:16+09:00",
+    "type": "media",
+    "title": "503号室の画像再確認状況",
+    "description": "12/24 10時のSUUMO画像・掲載元は取得不能。前回確認日時とリンクは維持し、現行募集は三井503を参照。"
+  },
+  {
     "id": "media-20261224-0858",
     "propertyId": "system-current-list",
     "timestamp": "2026-12-24T08:58:20+09:00",
     "type": "media",
     "title": "8件に間取り図と室内写真を追加",
     "description": "各住戸に間取り図1枚と室内写真3枚のリンクを追加しました。比較一覧でプレビューをオンにすると、この端末で掲載元の画像を確認できます。募集の確認日時は別に記録しています。"
-  },
-  {
-    "id": "recheck-2026-12-24",
-    "propertyId": "system-current-list",
-    "timestamp": "2026-12-24T07:15:52+09:00",
-    "type": "recheck",
-    "title": "現行8住戸の募集再確認",
-    "description": "12/24 07:15 JST、全8住戸の個別募集ページと問い合わせ導線を再確認。賃料・敷礼・入居時期に有効な新規変化なし。210号室の設備・間取り情報補足と503の照合URL再取得を記録。実空室・申込有無は電話未確認。公開側JSONはWeb取得不能で前回の公開反映も未確認。"
   },
   {
     "id": "u-20261224-0715-asyl-court-nishimagome-ii-210-details",
