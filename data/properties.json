@@ -1,5 +1,201 @@
 [
   {
+    "id": "kukuna-omori-206",
+    "name": "Kukuna Omori（ククナ オオモリ）",
+    "room": "206号室",
+    "rank": "B",
+    "status": "active",
+    "summary": "総額15万円、敷金0・礼金1ヶ月。2023年築RC、2階角部屋・三面採光、2K35.22㎡。大森町8分・平和島10分。HOME'S同一仲介の3店舗で号室一致、居住中・入居相談。洋室2室だが縦長続き間、保証100%で初期費用高め。",
+    "address": "東京都大田区大森東2丁目30-19",
+    "areaName": "大森町・平和島",
+    "structure": "RC",
+    "totalMonthlyCost": 150000,
+    "rent": 143000,
+    "managementFee": 7000,
+    "deposit": 0,
+    "keyMoney": 143000,
+    "layout": "2K（洋室6.5帖・洋室5.05帖・K2.5〜3帖）",
+    "area": 35.22,
+    "built": "2023-03",
+    "floor": 2,
+    "totalFloors": 5,
+    "direction": "西",
+    "stations": [
+      {
+        "name": "大森町駅",
+        "minutes": 8
+      },
+      {
+        "name": "平和島駅",
+        "minutes": 10
+      },
+      {
+        "name": "梅屋敷駅",
+        "minutes": 18
+      }
+    ],
+    "commute": {
+      "meguro": "平和島から品川乗換1回、駅間21分（12/19夜ジョルダン参考）＋徒歩10分＝31分。大森町経由は12/26朝駅間24〜34分＋徒歩8分＝32〜42分。平日朝時刻指定未確認、待ち別。",
+      "shinagawa": "平和島から京急直通7〜8分（12/20朝参考）＋徒歩10分＝17〜18分、平日朝時刻指定未確認、待ち別。",
+      "nihonbashi": "平和島から京急・浅草線直通25〜26分（12/21月曜8:26〜8:36発）＋徒歩10分＝35〜36分、待ち別。"
+    },
+    "commuteMinutes": {
+      "meguro": 42,
+      "shinagawa": 18,
+      "nihonbashi": 36
+    },
+    "occupancy": {
+      "twoPeople": true,
+      "evidence": "HOME'S大井町駅前店・大森店の206号室に二人入居可明記"
+    },
+    "amenities": [
+      "角部屋",
+      "三面採光",
+      "バス・トイレ別",
+      "独立洗面台",
+      "室内洗濯機置場",
+      "浴室乾燥機",
+      "追い焚き",
+      "温水洗浄便座",
+      "2口IHコンロ",
+      "ウォークインクローゼット",
+      "クローゼット",
+      "オートロック",
+      "TVモニター付インターホン",
+      "インターネット無料",
+      "宅配ボックス",
+      "エレベーター",
+      "バルコニー",
+      "駐輪場"
+    ],
+    "features": {
+      "western": true,
+      "cornerRoom": true,
+      "rcStructure": true,
+      "bathToilet": true,
+      "washstand": true,
+      "indoorLaundry": true,
+      "dryer": true,
+      "reheat": true,
+      "washlet": true,
+      "autoLock": true,
+      "monitor": true,
+      "delivery": true,
+      "elevator": true,
+      "aircon": true,
+      "twoBurners": true,
+      "internetFree": true,
+      "secondFloor": true,
+      "topFloor": false,
+      "southFacing": false,
+      "petAllowed": false,
+      "bicycle": true,
+      "balcony": true
+    },
+    "pet": "不可（HOME'S大井町駅前店）",
+    "soundproof": "具体的遮音性能未確認",
+    "layoutReview": {
+      "noJapaneseRoomEvidence": "206号室の図面は洋室5.05帖・6.5帖、室内写真はフローリング、和室なし",
+      "bedPosition": "奥6.5帖にダブルベッド案、収納・通路実寸要確認",
+      "deskPosition": "手前5.05帖を共有作業・食事空間とする案。大型机2台の併設は要実寸確認",
+      "diningPosition": "独立DKなし、手前洋室に小型食卓案",
+      "circulation": "玄関・廊下型K→手前洋室→奥洋室の縦長続き間。寝室へ共有室を通過。冷蔵庫・机・収納設置後の幅は要確認",
+      "bedSeparated": true,
+      "narrowRailroadLayout": true,
+      "furnitureFlexibility": "中〜低",
+      "coupleLiving": "35㎡超・洋室2室は強みだが独立LDKなし"
+    },
+    "buildingReview": {
+      "ageEvaluation": "2023年3月築、約3年9ヶ月",
+      "renovation": "築20年以内のため必須対象外",
+      "plumbing": "未確認",
+      "commonAreaManagement": "宅配・オートロックあり、管理実態未確認",
+      "earthquakeResistance": "耐震等級未確認",
+      "firstFloorRisk": "2階",
+      "sunlight": "西向き・三面採光表記、実際の日当たり未確認"
+    },
+    "availability": {
+      "occupancyStatus": "HOME'S3店舗で206号室の価格・面積一致、問い合わせ可、居住中。別会社の照合は未確認。実空室・申込は電話未確認",
+      "moveInDate": "相談（居住中）",
+      "listingUpdatedAt": "HOME'S大井町駅前店12/27、大森・大井町店12/26",
+      "phoneCheckRequired": true,
+      "consistency": "同一仲介会社3店舗で号室・価格・面積・敷礼一致、K帖数に差",
+      "urlCheck": "2026-12-27T10:05:23+09:00 HOME'S206号室3店舗の個別詳細を直接確認。",
+      "notes": "申込・退去予定、正式見積、家具寸法、初月付帯費、実空室要確認"
+    },
+    "initialCosts": {
+      "source": "https://www.homes.co.jp/chintai/b-1161440020639/",
+      "firstMonth": 150000,
+      "deposit": 0,
+      "keyMoney": 143000,
+      "brokerage": 157300,
+      "guaranteeInitial": 150000,
+      "support": 16500,
+      "knownSubtotal": 616800,
+      "knownSubtotalNote": "大井町駅前店条件。保証100%は家賃管理費を基礎とした概算。くらしーど24の支払時期要確認。",
+      "unknown": [
+        "火災保険料",
+        "鍵交換",
+        "清掃費・支払時期",
+        "日割り",
+        "フリーレント",
+        "その他必須費用"
+      ],
+      "annualGuarantee": 10500,
+      "renewalFee": 143000,
+      "shortTermPenalty": "1年未満解約で賃料1ヶ月（大森店）",
+      "moveBudget": {
+        "moving": 70000,
+        "furniture": 30000,
+        "oldHomeReserve": 50000,
+        "knownPlusBudget": 766800,
+        "notes": "仮予算、未確認費用別"
+      }
+    },
+    "links": [
+      {
+        "label": "HOME'S ミルフォード大井町駅前店206・12/27更新・専任媒介",
+        "url": "https://www.homes.co.jp/chintai/b-1161440020639/",
+        "status": "active"
+      },
+      {
+        "label": "HOME'S ミルフォード大森店206・12/26更新",
+        "url": "https://www.homes.co.jp/chintai/b-1161450019918/",
+        "status": "active"
+      },
+      {
+        "label": "HOME'S ミルフォード大井町店206・12/26更新",
+        "url": "https://www.homes.co.jp/chintai/b-1161460021148/",
+        "status": "active"
+      }
+    ],
+    "imageUrl": "https://image.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F116144%2Frent%2F20639%2F11%2F5%2Fy5b2.jpg&height=480&width=640",
+    "floorplanUrl": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F116144%2Frent%2F20639%2F1%2F2%2F3389.jpg&height=480&width=640",
+    "media": {
+      "sourceUrl": "https://www.homes.co.jp/chintai/b-1161440020639/",
+      "photos": [
+        {
+          "label": "リビング・ダイニング",
+          "url": "https://image.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F116144%2Frent%2F20639%2F11%2F5%2Fy5b2.jpg&height=480&width=640"
+        },
+        {
+          "label": "洋室",
+          "url": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F116144%2Frent%2F20639%2F13%2F17%2Fhtu6.jpg&height=480&width=640"
+        },
+        {
+          "label": "キッチン",
+          "url": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F116144%2Frent%2F20639%2F12%2F4%2Fu4i6.jpg&height=480&width=640"
+        }
+      ],
+      "checkedAt": "2026-12-27T10:05:23+09:00",
+      "linkOnly": true,
+      "note": "206掲載ページの参考写真。実際の撮影住戸・現況は内見確認。外部埋込み許諾未確認につきリンクのみ。"
+    },
+    "firstSeenAt": "2026-12-27T10:05:23+09:00",
+    "lastCheckedAt": "2026-12-27T10:05:23+09:00",
+    "updatedAt": "2026-12-27T10:05:23+09:00"
+  },
+  {
     "id": "j-gran-court-shinagawa-nishioi-west-313",
     "name": "ジェイグランコート品川西大井ウエスト",
     "room": "313号室",
@@ -91,7 +287,7 @@
       "listingUpdatedAt": "HOME'S12/26、ハウスコム12/24",
       "phoneCheckRequired": true,
       "consistency": "2社で号室・価格・敷礼・面積・入居時期一致",
-      "urlCheck": "2026-12-27T07:05:23+09:00 HOME'S313（12/26更新）・ハウスコム313を直接再確認。月15万円、敷0礼2、居住中・3月上旬予定。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-27T10:05:23+09:00 HOME'S313・ハウスコム313の個別募集を再確認。価格は従来通り。実空室・申込は電話未確認。",
       "notes": "礼金2ヶ月、申込・退去日、正式見積、角部屋・二面採光、家具実寸を確認"
     },
     "initialCosts": {
@@ -152,12 +348,12 @@
           "url": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/room/15608/15608250/15608250_4.jpg?v=1754877480"
         }
       ],
-      "checkedAt": "2026-12-27T07:05:23+09:00",
+      "checkedAt": "2026-12-27T10:05:23+09:00",
       "linkOnly": true,
       "note": "ハウスコム313掲載の間取り・参考写真。実際の撮影住戸・現況は内見確認。外部埋込許諾未確認につきリンクのみ。"
     },
     "firstSeenAt": "2026-12-26T19:05:23+09:00",
-    "lastCheckedAt": "2026-12-27T07:05:23+09:00",
+    "lastCheckedAt": "2026-12-27T10:05:23+09:00",
     "updatedAt": "2026-12-26T19:05:23+09:00"
   },
   {
@@ -252,7 +448,7 @@
       "listingUpdatedAt": "カナリー502・12/25、HOME'S同条件・12/25",
       "phoneCheckRequired": true,
       "consistency": "現行号室明記はカナリー1社、HOME'S現行は同階同面積同価格だが号室非表示。旧502掲載終了あり。",
-      "urlCheck": "2026-12-27T07:05:23+09:00 カナリー502（12/25更新）とHOME'S同階同面積（12/25更新、号室非表示）を直接再確認。月13.5万円、敷礼各1、1月中旬予定。旧HOME'S502は掲載終了のまま。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-27T10:05:23+09:00 カナリー502・HOME'S同条件の個別募集を再確認。価格は従来通り。実空室・申込は電話未確認。",
       "notes": "申込有無、正式入居日、仲介料、鍵交換条件、ペット、角部屋、二面採光、家具実寸を確認"
     },
     "initialCosts": {
@@ -321,12 +517,12 @@
           "url": "https://admaster-image.canary-app.com/10205/image/74756269-J03_0723451729.jpg"
         }
       ],
-      "checkedAt": "2026-12-27T07:05:23+09:00",
+      "checkedAt": "2026-12-27T10:05:23+09:00",
       "linkOnly": true,
       "note": "カナリー502掲載の間取り・参考写真。外部埋込許諾未確認につきリンクのみ。実際の撮影住戸・現況は内見確認。"
     },
     "firstSeenAt": "2026-12-25T16:05:23+09:00",
-    "lastCheckedAt": "2026-12-27T07:05:23+09:00",
+    "lastCheckedAt": "2026-12-27T10:05:23+09:00",
     "updatedAt": "2026-12-25T16:05:23+09:00"
   },
   {
@@ -418,7 +614,7 @@
       "listingUpdatedAt": "HOME'S702・12/26、VISION・スモッカは前回確認",
       "phoneCheckRequired": true,
       "consistency": "現行3媒体で号室・賃料・管理費・面積一致。ペット条件は媒体差",
-      "urlCheck": "2026-12-27T07:05:23+09:00 HOME'S702（12/26更新）を直接再確認。月12.6万円、敷礼各1、居住中・2月中旬予定。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-27T10:05:23+09:00 HOME'S702の個別募集を再確認。価格は従来通り。実空室・申込は電話未確認。",
       "notes": "退去・申込有無、仲介半額の適用条件、保証・清掃費、ペット、角部屋・二面採光、家具実寸を確認"
     },
     "initialCosts": {
@@ -486,12 +682,12 @@
           "url": "https://image1.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F149984%2Frent%2F117867%2F12%2F4%2Fmpq9.jpg&height=480&width=640"
         }
       ],
-      "checkedAt": "2026-12-27T07:05:23+09:00",
+      "checkedAt": "2026-12-27T10:05:23+09:00",
       "linkOnly": true,
       "note": "702掲載ページの参考写真・図面。実際の撮影住戸・現況は内見確認。外部埋込み許諾未確認のためリンクのみ。"
     },
     "firstSeenAt": "2026-12-25T07:05:25+09:00",
-    "lastCheckedAt": "2026-12-27T07:05:23+09:00",
+    "lastCheckedAt": "2026-12-27T10:05:23+09:00",
     "updatedAt": "2026-12-25T13:05:23+09:00"
   },
   {
@@ -581,7 +777,7 @@
       "listingUpdatedAt": "HOME'Sタウン201・12/26、ハウスコム同号室確認",
       "phoneCheckRequired": true,
       "consistency": "号室確定2社、価格・面積・入居時期一致。徒歩・築月・洋室帖数に差。角部屋はいい部屋ネット同条件掲載でのみ確認",
-      "urlCheck": "2026-12-27T07:05:23+09:00 HOME'Sタウン201（12/26更新）・HOME'Sハウスコム201・ハウスコム201を直接再確認。月13.9万円、敷礼各1、1月下旬予定。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-27T10:05:23+09:00 HOME'Sタウン201・ハウスコム201の個別募集を再確認。価格は従来通り。実空室・申込は電話未確認。",
       "notes": "正式見積、退去日・申込、角部屋・二面採光、家具実寸を要確認"
     },
     "initialCosts": {
@@ -636,7 +832,7 @@
     "imageUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/room/9262/9262087/9262087_3.jpg?v=1754877480",
     "floorplanUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/room/9262/9262087/9262087_1.jpg?v=1754877480",
     "firstSeenAt": "2026-12-23T16:05:23+09:00",
-    "lastCheckedAt": "2026-12-27T07:05:23+09:00",
+    "lastCheckedAt": "2026-12-27T10:05:23+09:00",
     "updatedAt": "2026-12-24T08:58:20+09:00",
     "commuteMinutes": {
       "meguro": 28,
@@ -741,7 +937,7 @@
       "listingUpdatedAt": "R-net12/25、ハウスコム現行",
       "phoneCheckRequired": true,
       "consistency": "号室・価格・面積・方角一致、入居時期差",
-      "urlCheck": "2026-12-27T07:05:23+09:00 ハウスコム0311・ピタットハウス311で月13.5万円・敷礼各1を再確認。ハウスコム相談、R-net即時の差継続。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-27T10:05:23+09:00 R-net311・ハウスコム0311・ピタットハウス311の個別募集を再確認。価格は従来通り。実空室・申込は電話未確認。",
       "notes": "正式見積、空室、入居日、ペット、寸法を確認"
     },
     "initialCosts": {
@@ -788,7 +984,7 @@
     "imageUrl": "https://cdn.img-asp.jp/bkn/109609499_5_325_325_3.jpg?t=01797827680",
     "floorplanUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/iRoom/15357/15357732/15357732_1.jpg?v=1754877480",
     "firstSeenAt": "2026-12-23T10:05:27+09:00",
-    "lastCheckedAt": "2026-12-27T07:05:23+09:00",
+    "lastCheckedAt": "2026-12-27T10:05:23+09:00",
     "updatedAt": "2026-12-24T10:08:16+09:00",
     "commuteMinutes": {
       "meguro": 32,
@@ -902,7 +1098,7 @@
       "listingUpdatedAt": "ファーストレント12/22（12/24 22時表示）、ハウスコム12/23、いい部屋ネット12/20相当、HOME'S同条件12/23（前回確認）",
       "phoneCheckRequired": true,
       "consistency": "現行号室・賃料・面積一致。過去のVision掲載は2027年2月中旬入居と異なるが直接取得不能、現在の条件根拠にはしない",
-      "urlCheck": "2026-12-27T07:05:23+09:00 ハウスコム302・ピタットハウス302・ファーストレント302を直接再確認。月12.2万円、敷0礼1、ハウスコム即時。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-27T10:05:23+09:00 ハウスコム302・ファーストレント302・ピタットハウス302の個別募集を再確認。価格は従来通り。実空室・申込は電話未確認。",
       "notes": "仲介無料の適用・別会社記載の付帯費用・火災保険・清掃費・短期違約金・家具実寸を要確認"
     },
     "initialCosts": {
@@ -963,7 +1159,7 @@
     "imageUrl": "https://cdn.img-asp.jp/bkn/109973278_5_325_325_3.jpg?t=01797827673",
     "floorplanUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/iRoom/15571/15571251/15571251_1.jpg?v=1754877480",
     "firstSeenAt": "2026-12-23T07:05:22+09:00",
-    "lastCheckedAt": "2026-12-27T07:05:23+09:00",
+    "lastCheckedAt": "2026-12-27T10:05:23+09:00",
     "updatedAt": "2026-12-24T10:08:16+09:00",
     "commuteMinutes": {
       "meguro": 20,
@@ -1079,7 +1275,7 @@
       "listingUpdatedAt": "HOME'S恵比寿12/25、SUUMO12/24",
       "phoneCheckRequired": true,
       "consistency": "HOME'Sタウン旧掲載終了、恵比寿HOME'S12/24・SUUMO12/23現行掲載と公式201を確認。",
-      "urlCheck": "2026-12-27T07:05:23+09:00 恵比寿不動産201とSUUMO同階同面積を直接再確認。月15万円、敷礼各1、即時。HOME'S恵比寿は取得不能。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-27T10:05:23+09:00 恵比寿不動産201（HOME'Sは取得不能）の個別募集を再確認。価格は従来通り。実空室・申込は電話未確認。",
       "notes": "申込・正式費用・角部屋・二面採光・無料ネット・24時間ゴミ出し・寸法要確認"
     },
     "initialCosts": {
@@ -1142,7 +1338,7 @@
     "imageUrl": "https://img01.suumo.com/front/gazo/fr/bukken/305/100542129305/100542129305_ro.jpg",
     "floorplanUrl": "https://img01.suumo.com/front/gazo/fr/bukken/305/100542129305/100542129305_co.jpg",
     "firstSeenAt": "2026-12-22T16:05:23+09:00",
-    "lastCheckedAt": "2026-12-27T07:05:23+09:00",
+    "lastCheckedAt": "2026-12-27T10:05:23+09:00",
     "updatedAt": "2026-12-24T10:08:16+09:00",
     "commuteMinutes": {
       "meguro": 25,
@@ -1248,7 +1444,7 @@
       "listingUpdatedAt": "ハウスコム12/23、ゼロヘヤ直接再確認、HOME'S12/24、いい部屋ネット12/21相当",
       "phoneCheckRequired": true,
       "consistency": "号室・賃料・面積一致、入居時期・向き・築月に媒体差。仲介料も媒体差",
-      "urlCheck": "2026-12-27T07:05:23+09:00 ハウスコム0210とゼロヘヤ210を直接再確認。月13.5万円、敷礼各1、即時／相談の差継続。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-27T10:05:23+09:00 ハウスコム0210・ゼロヘヤの個別募集を再確認。価格は従来通り。実空室・申込は電話未確認。",
       "notes": "申込有無・退去予定・方角・正式入居日・清掃費支払時期・鍵代・保険・家具実寸を確認"
     },
     "initialCosts": {
@@ -1306,7 +1502,7 @@
     "imageUrl": "https://www.r-core.co.jp/upload/image_thumbs/article_38865_1651282860_pnfz1pzC.jpg",
     "floorplanUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/iRoom/15550/15550857/15550857_1.jpg?v=1754877480",
     "firstSeenAt": "2026-12-22T10:05:24+09:00",
-    "lastCheckedAt": "2026-12-27T07:05:23+09:00",
+    "lastCheckedAt": "2026-12-27T10:05:23+09:00",
     "updatedAt": "2026-12-25T13:05:23+09:00",
     "commuteMinutes": {
       "meguro": 30,
@@ -1417,7 +1613,7 @@
       "listingUpdatedAt": "SUUMO12/24（前回確認）、ゼロヘヤ直接再確認、東京賃貸ラボ12/26",
       "phoneCheckRequired": true,
       "consistency": "ゼロヘヤ即入居、東京賃貸ラボ205（12/26更新）は相談。価格・面積一致、方角・築年に差。実空室は要電話確認。",
-      "urlCheck": "2026-12-27T07:05:23+09:00 ゼロヘヤ205・HOME'S三都市アース205（12/25更新）・東京賃貸ラボ205を直接再確認。月14.5万円、敷礼0、HOME'S空家即時、ゼロヘヤ即時。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-27T10:05:23+09:00 HOME'S205・ゼロヘヤの個別募集を再確認。価格は従来通り。実空室・申込は電話未確認。",
       "notes": "契約時費用、清掃費支払時期、短期違約金、鍵代、保証料、ペット、家具寸法を確認"
     },
     "initialCosts": {
@@ -1473,7 +1669,7 @@
     "imageUrl": "https://www.r-core.co.jp/upload/image_thumbs/article_56472_1770613589_x5CN2Ab0.jpg",
     "floorplanUrl": "https://lorehbprkszqgmhafhyk.supabase.co/storage/v1/object/public/property-images/9831862/1.jpg",
     "firstSeenAt": "2026-12-21T22:05:23+09:00",
-    "lastCheckedAt": "2026-12-27T07:05:23+09:00",
+    "lastCheckedAt": "2026-12-27T10:05:23+09:00",
     "updatedAt": "2026-12-27T07:05:23+09:00",
     "commuteMinutes": {
       "meguro": 20,
@@ -1598,7 +1794,7 @@
       "listingUpdatedAt": "三井12/26、ハウスコム現行、Woman.CHINTAI12/19・HOME'S12/24（前回確認）",
       "phoneCheckRequired": true,
       "consistency": "三井・ハウスコム503、Woman.CHINTAI同条件は賃料13.5万円・礼0。ハウスコム即入居、HOME'S同階同面積12/24は13.6万円・居住中・相談。実空室・正式条件は要確認。",
-      "urlCheck": "2026-12-27T07:05:23+09:00 三井503・ハウスコム503を直接再確認。月14.5万円、敷1礼0、ハウスコム即時。既存の媒体差は維持。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-27T10:05:23+09:00 三井503・ハウスコム503・HOME'S同条件の個別募集を再確認。価格は従来通り。実空室・申込は電話未確認。",
       "notes": "申込有無・正式入居時期・ペット条件・初期費用・家具実寸を要確認。"
     },
     "links": [
@@ -1627,7 +1823,7 @@
     "imageUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/iRoom/15386/15386963/15386963_10.jpg?v=1754877480",
     "floorplanUrl": "https://img-hc.s3-ap-northeast-1.amazonaws.com/img/iRoom/15386/15386963/15386963_1.jpg?v=1754877480",
     "firstSeenAt": "2026-09-11T06:53:14+09:00",
-    "lastCheckedAt": "2026-12-27T07:05:23+09:00",
+    "lastCheckedAt": "2026-12-27T10:05:23+09:00",
     "updatedAt": "2026-12-24T13:05:22+09:00",
     "initialCosts": {
       "source": "https://www.mitsui-chintai.co.jp/rf/tatemono/10177/503",
@@ -1763,7 +1959,7 @@
       "listingUpdatedAt": "三井12/26、東京賃貸ラボ12/11、HOME'S12/25以前（前回確認）",
       "phoneCheckRequired": true,
       "consistency": "三井・CHINTAI・HOME'Sで現行賃料一致。HOME'Sの一部にペット相談非該当表示、三井・CHINTAIは相談可。正式条件要確認。",
-      "urlCheck": "2026-12-27T07:05:23+09:00 三井802・東京賃貸ラボ802を直接再確認。月14.6万円、敷1礼0。 実空室・申込は電話未確認。",
+      "urlCheck": "2026-12-27T10:05:23+09:00 三井802・HOME'S802・東京賃貸ラボ802の個別募集を再確認。価格は従来通り。実空室・申込は電話未確認。",
       "notes": "申込有無・正式入居時期・ペット条件・初期費用・家具実寸を要確認。"
     },
     "links": [
@@ -1793,7 +1989,7 @@
     "imageUrl": "https://lorehbprkszqgmhafhyk.supabase.co/storage/v1/object/public/property-images/itandi-30253572/2.jpg",
     "floorplanUrl": "https://lorehbprkszqgmhafhyk.supabase.co/storage/v1/object/public/property-images/itandi-30253572/1.jpg",
     "firstSeenAt": "2026-09-11T06:53:14+09:00",
-    "lastCheckedAt": "2026-12-27T07:05:23+09:00",
+    "lastCheckedAt": "2026-12-27T10:05:23+09:00",
     "updatedAt": "2026-12-24T13:05:22+09:00",
     "priceAlternatives": [],
     "initialCosts": {
